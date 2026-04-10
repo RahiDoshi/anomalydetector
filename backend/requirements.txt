@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pdfplumber
+pypdf
+python-dotenv
+supabase
+joblib
+pandas
+numpy
+scikit-learn
+reportlab
+python-jose[cryptography]
+httpx

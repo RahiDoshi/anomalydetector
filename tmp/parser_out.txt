@@ -1,0 +1,64 @@
+﻿.\venv311\Scripts\python.e
+xe : Traceback (most 
+recent call last):
+At line:1 char:55
++ ... | Out-Null; .\venv31
+1\Scripts\python.exe backe
+nd\tests\run_parser_tes 
+...
++                 ~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (T  
+  raceback (most recent   
+  call last)::String)     
+[], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+  File "C:\projects\credit
+card\backend\tests\run_par
+ser_test.py", line 35, in 
+<module>
+PDF size: 1895 bytes
+Password protected: False
+[PDF_PARSER] Starting PDF parse...
+[PDF_PARSER] PDF is not encrypted.
+[PDF_PARSER]   Page 1: 9 cumulative lines.
+[PDF_PARSER] Extracted 9 raw lines from PDF.
+[PDF_PARSER]   Candidate line [2]: 01/04/2024 AMAZON INDIA PURCHASE -2,500.00 47,500.00
+    txns = 
+parse_statement(pdf_bytes)
+           
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\credit
+card\backend\services\pdf_
+parser.py", line 92, in 
+parse_statement
+    transactions = _parse_
+transactions(raw_lines)
+                   ^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\credit
+card\backend\services\pdf_
+parser.py", line 395, in 
+_parse_transactions
+    print(
+  File "C:\Users\Rahi Dosh
+i\AppData\Local\Programs\P
+ython\Python311\Lib\encodi
+ngs\cp1252.py", line 19, 
+in encode
+    return codecs.charmap_
+encode(input,self.errors,e
+ncoding_table)[0]
+           ^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode character '\u2192' 
+in position 17: character 
+maps to <undefined>

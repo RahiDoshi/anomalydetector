@@ -1,0 +1,32 @@
+﻿PDF size: 1895 bytes
+Password protected: False
+[PDF_PARSER] Starting PDF parse...
+[PDF_PARSER] PDF is not encrypted.
+[PDF_PARSER]   Page 1: 9 cumulative lines.
+[PDF_PARSER] Extracted 9 raw lines from PDF.
+[PDF_PARSER]   Candidate line [2]: 01/04/2024 AMAZON INDIA PURCHASE -2,500.00 47,500.00
+[PDF_PARSER]     => 2024-04-01 | 'AMAZON INDIA PURCHASE' | amount=-2500.0 | balance=47500.0
+[PDF_PARSER]   Candidate line [3]: 03 Apr 2024 SWIGGY ORDER FOOD -450.75 47,049.25
+[PDF_PARSER]     => 2024-04-03 | 'SWIGGY ORDER FOOD' | amount=-450.75 | balance=47049.25
+[PDF_PARSER]   Candidate line [4]: 2024-04-05 SALARY CREDIT 50,000.00 CR 97,049.25
+[PDF_PARSER]     => 2024-04-05 | 'SALARY CREDIT' | amount=50000.0 | balance=97049.25
+[PDF_PARSER]   Candidate line [5]: 07/04/24 NETFLIX SUBSCRIPTION DR -649.00 96,400.25
+[PDF_PARSER]     => 2024-04-07 | 'NETFLIX SUBSCRIPTION' | amount=-649.0 | balance=96400.25
+[PDF_PARSER]   Candidate line [6]: 10-Apr-2024 ATM WITHDRAWAL (5,000.00) 91,400.25
+[PDF_PARSER]     => 2024-04-10 | 'ATM WITHDRAWAL' | amount=-5000.0 | balance=91400.25
+[PDF_PARSER]   Candidate line [7]: 20/04/2024 UPI REFUND 1,200.00 CR 92,279.75
+[PDF_PARSER]     => 2024-04-20 | 'UPI REFUND' | amount=1200.0 | balance=92279.75
+[PDF_PARSER]   Candidate line [8]: 25/04/2024 FUEL PETROL PUMP DELHI *1,500.00 90,779.75
+[PDF_PARSER]     => 2024-04-25 | 'FUEL PETROL PUMP DELHI' | amount=-1500.0 | balance=90779.75
+[PDF_PARSER] Identified 7 transactions.
+
+=== 7 transactions found ===
+  2024-04-01  AMAZON INDIA PURCHASE                     -2500.00  bal=47500.0
+  2024-04-03  SWIGGY ORDER FOOD                          -450.75  bal=47049.25
+  2024-04-05  SALARY CREDIT                           +  50000.00  bal=97049.25
+  2024-04-07  NETFLIX SUBSCRIPTION                       -649.00  bal=96400.25
+  2024-04-10  ATM WITHDRAWAL                            -5000.00  bal=91400.25
+  2024-04-20  UPI REFUND                              +   1200.00  bal=92279.75
+  2024-04-25  FUEL PETROL PUMP DELHI                    -1500.00  bal=90779.75
+
+Γ£à  ALL ASSERTIONS PASSED

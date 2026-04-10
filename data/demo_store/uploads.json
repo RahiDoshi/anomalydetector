@@ -1,0 +1,29 @@
+[
+  {
+    "id": "73811dfe-b8b6-46cf-9ede-08d4cfd7b036",
+    "user_id": "df6ce717-fdaa-4809-8cfe-e57a279fee3e",
+    "filename": "9104855038328022026_unlocked.pdf",
+    "uploaded_at": "2026-04-10T15:05:33.712767+00:00",
+    "status": "done",
+    "transaction_count": 44,
+    "anomaly_count": 0
+  },
+  {
+    "id": "dd540603-a2fe-4f42-b549-1375af167863",
+    "user_id": "df6ce717-fdaa-4809-8cfe-e57a279fee3e",
+    "filename": "OpTransactionHistoryUX503-04-2026.pdf",
+    "uploaded_at": "2026-04-10T15:10:58.744908+00:00",
+    "status": "done",
+    "transaction_count": 658,
+    "anomaly_count": 36
+  },
+  {
+    "id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "user_id": "df6ce717-fdaa-4809-8cfe-e57a279fee3e",
+    "filename": "OpTransactionHistoryUX503-04-2026.pdf",
+    "uploaded_at": "2026-04-10T19:16:49.873500+00:00",
+    "status": "done",
+    "transaction_count": 658,
+    "anomaly_count": 36
+  }
+]
