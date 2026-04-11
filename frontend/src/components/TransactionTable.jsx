@@ -104,7 +104,7 @@ export default function TransactionTable({ transactions, uploadId }) {
             {filtered.map((t, i) => (
               <tr key={t.id || i} className={t.is_anomaly ? 'anomaly-row' : ''}>
                 <td style={{ whiteSpace:'nowrap', color:'var(--text-2)', fontSize:'0.82rem' }}>{t.date || '—'}</td>
-                <td style={{ maxWidth:260 }}>
+                <td style={{ maxWidth:200, wordBreak: 'break-all', overflowWrap: 'anywhere' }}>
                   <span title={t.description}>{t.description?.length > 45 ? t.description.slice(0,45)+'…' : t.description || '—'}</span>
                 </td>
                 <td style={{ textAlign:'right', fontFamily:'monospace', fontWeight:600, color: t.amount < 0 ? '#ef4444' : '#10b981', whiteSpace:'nowrap' }}>
