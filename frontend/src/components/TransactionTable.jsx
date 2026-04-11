@@ -44,25 +44,27 @@ export default function TransactionTable({ transactions, uploadId }) {
   return (
     <div className="fade-up">
       {/* Controls */}
-      <div style={{ display:'flex', gap:12, flexWrap:'wrap', marginBottom:16, alignItems:'center' }}>
+      <div className="table-controls" style={{ display:'flex', gap:12, flexWrap:'wrap', marginBottom:16, alignItems:'center', justifyContent: 'space-between' }}>
         <input
-          className="input"
-          placeholder="Search description, amount..."
+          className="input search-input"
+          placeholder="Search items..."
           value={search}
           onChange={e => setSearch(e.target.value)}
-          style={{ maxWidth:280 }}
+          style={{ flex: 1, minWidth: 200, maxWidth: 280 }}
         />
-        <div style={{ display:'flex', gap:6 }}>
-          {[['all','All'],['anomaly','Anomalies Only'],['normal','Normal Only']].map(([val,lbl]) => (
+        <div className="filter-buttons" style={{ display:'flex', gap:6, flexWrap: 'wrap' }}>
+          {[['all','All'],['anomaly','Anomalies'],['normal','Normal']].map(([val,lbl]) => (
             <button
               key={val}
               onClick={() => setFilter(val)}
               style={{
-                padding:'8px 16px', borderRadius:8, fontSize:'0.85rem', fontWeight:600, cursor:'pointer',
+                padding:'8px 14px', borderRadius:8, fontSize:'0.85rem', fontWeight:600, cursor:'pointer',
                 background: filter === val ? 'var(--accent-gradient)' : 'transparent',
                 border:     filter === val ? 'none' : '1px solid var(--border)',
                 color:      filter === val ? '#fff' : 'var(--text-2)',
-                boxShadow:  filter === val ? '0 4px 12px rgba(45,212,191,0.2)' : 'none'
+                boxShadow:  filter === val ? '0 4px 12px rgba(45,212,191,0.2)' : 'none',
+                flexGrow: 1,
+                textAlign: 'center'
               }}
             >{lbl}</button>
           ))}
@@ -72,10 +74,10 @@ export default function TransactionTable({ transactions, uploadId }) {
             href={getReportUrl(uploadId)}
             target="_blank"
             rel="noreferrer"
-            className="btn-primary"
-            style={{ marginLeft:'auto', textDecoration:'none', padding:'7px 18px', fontSize:'0.85rem' }}
+            className="btn-primary dl-btn"
+            style={{ textDecoration:'none', padding:'7px 18px', fontSize:'0.85rem', whiteSpace: 'nowrap' }}
           >
-            ⬇ Download Report
+            ⬇ Download
           </a>
         )}
       </div>

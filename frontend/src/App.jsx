@@ -1,14 +1,14 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import { useState, useEffect, createContext, useContext } from 'react'
 import { auth } from './lib/supabase'
+import Landing   from './pages/Landing'
 import Login     from './pages/Login'
 import Signup    from './pages/Signup'
 import Dashboard from './pages/Dashboard'
 import Upload    from './pages/Upload'
 import Results   from './pages/Results'
-import Navbar    from './components/Navbar'
-
-// ── Auth Context ──────────────────────────────────────────────
+import UpdatePassword from './pages/UpdatePassword'
+import Navbar    from './components/Navbar'// ── Auth Context ──────────────────────────────────────────────
 export const AuthContext = createContext(null)
 export const useAuth = () => useContext(AuthContext)
 
@@ -55,9 +55,13 @@ export default function App() {
       <AuthContext.Provider value={{ user, loading }}>
         <BrowserRouter>
           <Routes>
+            {/* Public routes */}
+            <Route path="/"       element={<Landing />} />
             <Route path="/login"  element={<Login />} />
             <Route path="/signup" element={<Signup />} />
-            <Route path="/" element={
+            <Route path="/update-password" element={<UpdatePassword />} />
+            {/* Protected routes */}
+            <Route path="/dashboard" element={
               <ProtectedRoute>
                 <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
                   <Navbar />

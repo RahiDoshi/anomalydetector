@@ -20,7 +20,7 @@ export default function Signup() {
     if (error) { toast.error(error.message); return }
     if (isDemoMode) {
       toast.success('Account created!')
-      navigate('/')
+      navigate('/dashboard')
     } else {
       toast.success('Check your email to confirm your account.')
       navigate('/login')

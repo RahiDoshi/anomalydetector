@@ -25,5 +25,14 @@
     "status": "done",
     "transaction_count": 658,
     "anomaly_count": 36
+  },
+  {
+    "id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "user_id": "baeb462b-e35b-43f3-8d5f-c2fb53463b3e",
+    "filename": "9104855038328022026_unlocked.pdf",
+    "uploaded_at": "2026-04-11T19:02:05.735395+00:00",
+    "status": "done",
+    "transaction_count": 44,
+    "anomaly_count": 0
   }
 ]

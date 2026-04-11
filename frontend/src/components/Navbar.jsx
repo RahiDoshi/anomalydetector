@@ -31,7 +31,7 @@ export default function Navbar() {
     }}>
       <div style={{ maxWidth: 1200, margin: '0 auto', display: 'flex', alignItems: 'center', height: 70, gap: 16 }}>
         {/* Logo */}
-        <Link to="/" style={{ display:'flex', alignItems:'center', gap:12, textDecoration:'none', marginRight:24 }}>
+        <Link to="/dashboard" style={{ display:'flex', alignItems:'center', gap:12, textDecoration:'none', marginRight:24 }}>
           <img src="/logo.png" alt="AnomalyGuard Logo" style={{ width: 36, height: 36, objectFit: 'contain' }} />
           <span className="logo-text" style={{ fontWeight:800, fontSize:'1.15rem', color:'var(--text-1)', letterSpacing:'-0.03em' }}>
             AnomalyGuard
@@ -40,8 +40,8 @@ export default function Navbar() {
 
         {/* Nav links */}
         <div style={{ display:'flex', gap:8, flex:1 }}>
-          {[['/', 'Dashboard'], ['/upload', 'Upload']].map(([path, label]) => (
-            <Link key={path} to={path} style={{
+          {[[ '/dashboard', 'Dashboard'], ['/upload', 'Upload']].map(([path, label]) => (
+            <Link key={path} to={path} className="nav-link" style={{
               padding:      '8px 16px',
               borderRadius: 12,
               textDecoration: 'none',
@@ -63,7 +63,7 @@ export default function Navbar() {
           </button>
           
           {isDemoMode && (
-            <span style={{ fontSize:'0.72rem', padding:'4px 12px', borderRadius:999, background:'rgba(245,158,11,0.1)', color:'#f59e0b', border:'1px solid rgba(245,158,11,0.2)', fontWeight:700 }}>
+            <span className="demo-badge" style={{ fontSize:'0.72rem', padding:'4px 12px', borderRadius:999, background:'rgba(245,158,11,0.1)', color:'#f59e0b', border:'1px solid rgba(245,158,11,0.2)', fontWeight:700 }}>
               DEMO
             </span>
           )}
@@ -76,11 +76,19 @@ export default function Navbar() {
         </div>
       </div>
       <style>{`
-        @media (min-width: 600px) { .user-email { display: block !important; } }
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+          nav { padding: 0 1rem !important; }
+          .nav-link { padding: 6px 12px !important; font-size: 0.85rem !important; }
+        }
         @media (max-width: 600px) {
           .logo-text { display: none !important; }
           .right-nav { gap: 8px !important; }
-          .sign-out-btn { padding: 8px 12px !important; font-size: 0.75rem !important; }
+          .sign-out-btn { padding: 6px 12px !important; font-size: 0.75rem !important; }
+          .nav-link { font-size: 0.8rem !important; padding: 6px 10px !important; }
+        }
+        @media (max-width: 400px) {
+          .demo-badge { display: none !important; } /* Hide DEMO on extremely small screens */
         }
       `}</style>
     </nav>

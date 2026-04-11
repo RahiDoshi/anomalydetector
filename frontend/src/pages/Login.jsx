@@ -16,12 +16,30 @@ export default function Login() {
     setLoading(false)
     if (error) { toast.error(error.message); return }
     toast.success('Welcome back!')
-    navigate('/')
+    navigate('/dashboard')
   }
 
   const handleGoogleSignIn = async () => {
     const { error } = await signInWithGoogle()
     if (error) { toast.error(error.message) }
+  }
+
+  const handleResetPassword = async (e) => {
+    e.preventDefault()
+    if (!email) {
+      toast.error('Please enter your email address first.')
+      return
+    }
+    setLoading(true)
+    const { error } = await auth.resetPasswordForEmail(email, {
+      redirectTo: `${window.location.origin}/update-password`,
+    })
+    setLoading(false)
+    if (error) {
+      toast.error(error.message)
+    } else {
+      toast.success('Password reset email sent! Check your inbox.')
+    }
   }
 
   return (
@@ -116,7 +134,7 @@ export default function Login() {
                 <label style={{ fontSize: '0.86rem', fontWeight: 600, color: 'var(--text-2)' }}>
                   Password
                 </label>
-                <a href="#" style={{ fontSize: '0.8rem', color: 'var(--accent)', textDecoration: 'none', fontWeight: 600 }}>Forgot?</a>
+                <button type="button" onClick={handleResetPassword} disabled={loading} style={{ background: 'none', border: 'none', padding: 0, cursor: 'pointer', fontSize: '0.8rem', color: 'var(--accent)', fontWeight: 600 }}>Forgot?</button>
               </div>
               <input
                 className="input"

@@ -46,7 +46,7 @@ export default function Results() {
         <div style={{ position: 'relative', zIndex: 1, display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 16 }}>
           <div>
             <div style={{ display:'flex', alignItems:'center', gap:8, marginBottom:8 }}>
-              <Link to="/" style={{ color:'var(--text-3)', textDecoration:'none', fontSize:'0.85rem', fontWeight: 600 }}>← Back to Dashboard</Link>
+              <Link to="/dashboard" style={{ color:'var(--text-3)', textDecoration:'none', fontSize:'0.85rem', fontWeight: 600 }}>← Back to Dashboard</Link>
             </div>
             <h1 style={{ margin:0, fontSize:'2.2rem', fontWeight:800, letterSpacing:'-0.03em', color: 'var(--text-1)' }}>
               Analysis Results

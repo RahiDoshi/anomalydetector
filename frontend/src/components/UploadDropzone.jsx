@@ -6,14 +6,18 @@ export default function UploadDropzone({ onFile, loading }) {
     if (accepted.length > 0) onFile(accepted[0])
   }, [onFile])
 
-  const { getRootProps, getInputProps, isDragActive, isDragReject } = useDropzone({
+  const { getRootProps, getInputProps, isDragActive, isDragReject, fileRejections } = useDropzone({
     onDrop,
     accept: { 'application/pdf': ['.pdf'] },
     multiple: false,
     disabled: loading,
+    maxSize: 5242880, // 5MB limit
   })
 
-  const borderColor = isDragReject  ? 'var(--danger)'
+  // Check if rejected specifically because of size
+  const isTooLarge = fileRejections.length > 0 && fileRejections[0].errors[0]?.code === 'file-too-large';
+
+  const borderColor = isDragReject || isTooLarge ? 'var(--danger)'
     : isDragActive ? 'var(--accent)'
     : 'var(--border)'
 
@@ -47,13 +51,13 @@ export default function UploadDropzone({ onFile, loading }) {
       ) : (
         <div>
           <div style={{ fontSize:'3rem', marginBottom:16 }}>
-            {isDragReject ? '❌' : isDragActive ? '📂' : '📄'}
+            {isTooLarge ? '⚠️' : isDragReject ? '❌' : isDragActive ? '📂' : '📄'}
           </div>
           <p style={{ fontWeight:600, fontSize:'1rem', color:'var(--text-1)', margin:'0 0 8px' }}>
             {isDragActive ? 'Drop your PDF here!' : 'Drag & drop your statement PDF'}
           </p>
-          <p style={{ color:'var(--text-3)', fontSize:'0.85rem', margin:'0 0 20px' }}>
-            {isDragReject ? 'Only PDF files are accepted' : 'or click to browse — any bank, any format'}
+          <p style={{ color: isTooLarge || isDragReject ? 'var(--danger)' : 'var(--text-3)', fontSize:'0.85rem', margin:'0 0 20px', fontWeight: isTooLarge || isDragReject ? 600 : 400 }}>
+            {isTooLarge ? 'File is too large (Maximum 5MB allowed)' : isDragReject ? 'Only PDF files are accepted' : 'or click to browse — any bank, any format'}
           </p>
           {!isDragActive && (
             <span className="btn-primary" style={{ display:'inline-block', pointerEvents:'none' }}>

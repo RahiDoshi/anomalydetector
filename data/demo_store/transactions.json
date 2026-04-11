@@ -10878,5 +10878,357 @@
     "description": "28/02/2026 hi013@okici",
     "amount": 960.02,
     "balance": null
+  },
+  {
+    "id": "b66d25d6-66b0-419f-9c05-a594becbe70f",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-01",
+    "description": "Yourn Oupllening nBualllance on : null null null null",
+    "amount": 1486.11,
+    "balance": null
+  },
+  {
+    "id": "9d5576d7-acdb-420f-aca6-d1f412ed63ab",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-01",
+    "description": "UPI 603259579864/SHOBHA L/UBIN/ds7942621@/UPI - 0",
+    "amount": -30.0,
+    "balance": 1456.11
+  },
+  {
+    "id": "a69580fb-1c32-46e6-9d15-e8ea7b182b0d",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-02",
+    "description": "UPI 603379974971/FULMATI /SBIN/8935918279/UPI - 0",
+    "amount": -26.0,
+    "balance": 1430.11
+  },
+  {
+    "id": "809f72fd-e517-41fd-bce4-c874e87fdaf0",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-02",
+    "description": "UPI 603380009355/Maha Mum/ICIC/mmmocl.zkp/UPI - 0",
+    "amount": -20.0,
+    "balance": 1410.11
+  },
+  {
+    "id": "bfac1322-349f-4419-83af-9f70a2315a38",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-02",
+    "description": "UPI 603313346115/AKHILESH/UNBA/bharatpe.9/Pay t - 0",
+    "amount": -60.0,
+    "balance": 1350.11
+  },
+  {
+    "id": "6a93c407-e7e2-4491-bdda-cffea239e710",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-03",
+    "description": "UPI 603453846854/Indian R/SBIN/bdpg2.irut/UPI - 0",
+    "amount": -19.4,
+    "balance": 1330.71
+  },
+  {
+    "id": "55a72c1b-e9bf-453d-886d-3513ede7a744",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-04",
+    "description": "UPI 603573547298/Maha Mum/ICIC/mmmocl.zkp/UPI - 0",
+    "amount": -20.0,
+    "balance": 1310.71
+  },
+  {
+    "id": "b34e7ccf-d67c-41ff-bcd3-38ae9d23c657",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-05",
+    "description": "UPI 603649454592/BHAVESH /UTIB/shreekrish/UPI - 0",
+    "amount": -300.0,
+    "balance": 1010.71
+  },
+  {
+    "id": "07823a99-7962-4216-8b55-5fb7b790a773",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-06",
+    "description": "UPI 603713992905/Maha Mum/ICIC/mmmocl.zkp/UPI - 0",
+    "amount": -20.0,
+    "balance": 990.71
+  },
+  {
+    "id": "5a593359-5bd6-4052-9233-045f70f53416",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-07",
+    "description": "UPI 603868715322/Indian R/SBIN/bdpg2.irut/UPI - 0",
+    "amount": -29.1,
+    "balance": 961.61
+  },
+  {
+    "id": "afa81364-542f-4145-9791-10411bc692bc",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-09",
+    "description": "UPI 604088448504/Aum Vija/PPIW/8104321869/Paid - 0",
+    "amount": 150.0,
+    "balance": 1111.61
+  },
+  {
+    "id": "e1a64352-b311-417a-80f4-09da4f2bea5e",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-09",
+    "description": "UPI 604053390240/Banusali/UTIB/gpay-11256/UPI - 0",
+    "amount": -98.0,
+    "balance": 1013.61
+  },
+  {
+    "id": "e3cd6afd-c223-4f58-a5b0-89b7fccf3026",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-09",
+    "description": "UPI 640698271823/RACHANA /HDFC/doshividhi/UPI - 0",
+    "amount": 1500.0,
+    "balance": 2513.61
+  },
+  {
+    "id": "7648e291-dda1-418e-8521-02a5f27d1256",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-10",
+    "description": "UPI 604181692650/F3 CORPO/HDFC/f3corporat/UPI - 0",
+    "amount": -155.0,
+    "balance": 2358.61
+  },
+  {
+    "id": "69a3829d-df58-4233-8ab2-8bd09b174845",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-11",
+    "description": "UPI 640848660407/YASH PRA/UBIN/yashp.bhur/Jk - 0",
+    "amount": 145.0,
+    "balance": 2503.61
+  },
+  {
+    "id": "b00a6ffa-62b4-467a-af6b-13209aef203f",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-11",
+    "description": "UPI 604251284039/Maha Mum/ICIC/mmmocl.zkp/UPI - 0",
+    "amount": -20.0,
+    "balance": 2483.61
+  },
+  {
+    "id": "baf4d273-ae39-45c5-a32c-686ce6fa4420",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-11",
+    "description": "UPI 604252234216/AKRO HOS/YESB/q626849446/UPI - 0",
+    "amount": -350.0,
+    "balance": 2133.61
+  },
+  {
+    "id": "777877d7-311b-4690-af85-4c79fdec5ba1",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-12",
+    "description": "UPI 604396648255/Param Vi/PPIW/8779907431/UPI - 0",
+    "amount": -50.0,
+    "balance": 2083.61
+  },
+  {
+    "id": "b0ac1bac-5982-4db9-a6ad-c7901334146b",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-14",
+    "description": "UPI 604596955453/Banusali/UTIB/gpay-11256/UPI - 0 Visit https://sbi.co.in Customer CareNumber: 1800 1234 Customer Care Email: customercare@sbi.co.in 3 of 4 Welcome Ms. RAHI BHAVESH DOSHI Customer XXXXXXX0383",
+    "amount": -9.0,
+    "balance": 2074.61
+  },
+  {
+    "id": "18a31b73-7743-43a8-8862-3c63f76487c8",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-16",
+    "description": "UPI 604761769613/Maha Mum/ICIC/mmmocl.zkp/UPI - 0",
+    "amount": -20.0,
+    "balance": 2054.61
+  },
+  {
+    "id": "8a296e33-6ece-4639-80ec-81c002f4b570",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-17",
+    "description": "UPI 604841282718/N M STAT/YESB/paytmqr6pl/UPI - 0",
+    "amount": -100.0,
+    "balance": 1954.61
+  },
+  {
+    "id": "988722bd-5581-4dfe-b1b8-19a87fcad022",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-17",
+    "description": "UPI 604855292696/GANESH S/UTIB/9920468158/UPI - 0",
+    "amount": -260.0,
+    "balance": 1694.61
+  },
+  {
+    "id": "3a7811cd-c6a7-40a5-b21d-0629376d7982",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-17",
+    "description": "UPI 604855298191/Mahalaxm/YESB/paytmqr61u/UPI - 0",
+    "amount": -36.0,
+    "balance": 1658.61
+  },
+  {
+    "id": "8439e975-a8fb-42d2-8400-d4dd4144c226",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-18",
+    "description": "UPI 604972800956/Maha Mum/ICIC/mmmocl.zkp/UPI - 0",
+    "amount": -20.0,
+    "balance": 1638.61
+  },
+  {
+    "id": "b4b91457-5f36-4b0b-91db-637763ea7a9f",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-20",
+    "description": "UPI 605166646920/REHAAN A/ICIC/rehaanaga7/UPI - 0",
+    "amount": -6.0,
+    "balance": 1632.61
+  },
+  {
+    "id": "a522470c-7f25-42e6-a3b4-c67343d7a397",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-20",
+    "description": "UPI 605175438874/JAYKUMAR/UBIN/8108536141/UPI - 0",
+    "amount": -53.0,
+    "balance": 1579.61
+  },
+  {
+    "id": "7ef1f57a-30eb-4a03-bfdf-059f4aa8e261",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-21",
+    "description": "UPI 605204726199/DMART RE/HDFC/dmartready/UPI - 0",
+    "amount": -277.0,
+    "balance": 1302.61
+  },
+  {
+    "id": "15cec26e-1479-4ab7-89e6-079de7beb066",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-22",
+    "description": "UPI 102758369196/NETFLIX /HDFC/netflixupi/Month - 0",
+    "amount": -199.0,
+    "balance": 1103.61
+  },
+  {
+    "id": "d6d8023f-e8d8-46f0-8574-5ad303e85a69",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-22",
+    "description": "UPI 641974259882/RACHANA /HDFC/doshividhi/UPI - 0",
+    "amount": 500.0,
+    "balance": 1603.61
+  },
+  {
+    "id": "b145dc74-829e-45fa-9662-2c3f056eecfc",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-22",
+    "description": "UPI 641937016603/DOLLY KA/ICIC/dollydoshi/UPI - 0",
+    "amount": 1000.0,
+    "balance": 2603.61
+  },
+  {
+    "id": "5c75c9bf-b677-4c43-8a28-4f136d9e8fca",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-22",
+    "description": "UPI 119012132545/UNNATI P/HDFC/unnatidosh/UPI - 0",
+    "amount": 500.0,
+    "balance": 3103.61
+  },
+  {
+    "id": "c6071184-4eef-45c1-b6eb-a919104515f0",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-22",
+    "description": "UPI 605357827102/PVR INOX/RATN/amznplpvrv/UPI - 0",
+    "amount": -2580.0,
+    "balance": 523.61
+  },
+  {
+    "id": "55f7d045-697d-4471-a44c-d7894abe7655",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-22",
+    "description": "UPI 605363852408/Sunil Ya/IDIB/8178847478/UPI - 0",
+    "amount": -38.0,
+    "balance": 485.61
+  },
+  {
+    "id": "e6bd4f0a-23ed-4fdb-8eb1-8cba5f63dd4b",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-23",
+    "description": "UPI 605495570097/Maha Mum/ICIC/mmmocl.zkp/UPI - 0",
+    "amount": -20.0,
+    "balance": 465.61
+  },
+  {
+    "id": "a07a18cb-2629-488e-aeca-60add0b70d94",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-24",
+    "description": "UPI 642151739573/RACHANA /HDFC/doshividhi/UPI - 0",
+    "amount": 1000.0,
+    "balance": 1465.61
+  },
+  {
+    "id": "c20682c0-4064-42d3-858f-4162eb4c620c",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-24",
+    "description": "UPI 605573293549/airtel/UTIB/airtel.pay/UPI - 0",
+    "amount": -579.0,
+    "balance": 886.61
+  },
+  {
+    "id": "0f5cb7c9-4e56-4537-b0af-ac0ed454f9b9",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-25",
+    "description": "UPI 642279883283/RACHANA /HDFC/doshividhi/UPI - 0",
+    "amount": 600.0,
+    "balance": 1486.61
+  },
+  {
+    "id": "e99565c9-6e7a-409d-85a6-5b39154a6c0a",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-25",
+    "description": "UPI 605686641144/Maha Mum/ICIC/mmmocl.zkp/UPI - 0",
+    "amount": -20.0,
+    "balance": 1466.61
+  },
+  {
+    "id": "613d9405-7fb5-4883-8d16-5eff4e1fb664",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-25",
+    "description": "UPI 605618457613/YASH PRA/UBIN/yashp.bhur/UPI - 0",
+    "amount": -36.0,
+    "balance": 1430.61
+  },
+  {
+    "id": "9a45bed9-da84-4176-b42f-d9cc42d05368",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-25",
+    "description": "UPI 605618615081/Maha Mum/ICIC/mmmocl.zkp/UPI - 0",
+    "amount": -20.0,
+    "balance": 1410.61
+  },
+  {
+    "id": "8d8bb050-20b3-45a5-89b7-ab25d1ecb224",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-25",
+    "description": "UPI 605622166780/VIJAYSHA/BARB/vijaytiwar/UPI - 0",
+    "amount": -29.0,
+    "balance": 1381.61
+  },
+  {
+    "id": "06c6d809-54bc-44cc-afe8-66db0fc1e761",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-27",
+    "description": "UPI 605891690328/F3 CORPO/HDFC/f3corporat/UPI - 0",
+    "amount": -155.0,
+    "balance": 1226.61
+  },
+  {
+    "id": "02912f61-c5f4-492c-a8cf-59baa8e9e6cc",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-27",
+    "description": "UPI 605891840889/ARISHA D/HDFC/arishameht/UPI - 0",
+    "amount": -50.0,
+    "balance": 1176.61
+  },
+  {
+    "id": "fc0c239c-7ad6-4564-940e-036a46e3fb93",
+    "upload_id": "95f9c8dc-3931-40e7-858a-28434e1c6dea",
+    "date": "2026-02-28",
+    "description": "Your Closing Balance on : *All dates are in DD-MM-YY format Contents of this statement will be considered correct if no error is reported within 30 days of receipt of the statement. Visit https://sbi.co.in Customer CareNumber: 1800 1234 Customer Care Email: customercare@sbi.co.in 4 of 4",
+    "amount": 1176.61,
+    "balance": null
   }
 ]
