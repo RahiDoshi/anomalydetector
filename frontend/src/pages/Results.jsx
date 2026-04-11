@@ -31,11 +31,10 @@ export default function Results() {
   const anomalyCount = data?.anomaly_count || 0
 
   return (
-    <div style={MAX_WIDTH}>
+    <div className="page-container" style={MAX_WIDTH}>
       
       {/* ── Dynamic Hero Block ───────────────────────── */}
-      <div className="glass fade-up" style={{
-        padding: '3rem',
+      <div className="glass fade-up hero-block" style={{
         marginBottom: '2.5rem',
         background: 'linear-gradient(135deg, rgba(81,140,248,0.06) 0%, rgba(56,189,248,0.05) 100%)',
         position: 'relative',
@@ -107,7 +106,7 @@ export default function Results() {
           </div>
 
           {/* Chart + Risk */}
-          <div className="fade-up" style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:24, marginBottom:32, animationDelay: '0.3s' }}>
+          <div className="fade-up viz-row" style={{ display:'grid', gap:24, marginBottom:32, animationDelay: '0.3s' }}>
             <AnomalyChart normalCount={normalCount} anomalyCount={anomalyCount} />
             <RiskCard anomalyPct={data.anomaly_pct} anomalyCount={anomalyCount} total={data.total} />
           </div>
@@ -121,6 +120,16 @@ export default function Results() {
           </div>
         </>
       )}
+      <style>{`
+        .page-container { padding-left: 1.5rem; padding-right: 1.5rem; }
+        .hero-block { padding: 3rem; }
+        .viz-row { grid-template-columns: 1fr 1fr; }
+        @media (max-width: 768px) {
+          .page-container { padding-left: 1rem; padding-right: 1rem; }
+          .hero-block { padding: 1.5rem; }
+          .viz-row { grid-template-columns: 1fr !important; }
+        }
+      `}</style>
     </div>
   )
 }

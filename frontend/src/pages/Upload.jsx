@@ -67,10 +67,9 @@ export default function Upload() {
   }
 
   return (
-    <div style={MAX_WIDTH}>
+    <div className="page-container" style={MAX_WIDTH}>
       {/* ── Dynamic Hero Block ───────────────────────── */}
-      <div className="glass fade-up" style={{
-        padding: '3rem',
+      <div className="glass fade-up hero-block" style={{
         marginBottom: '2.5rem',
         background: 'linear-gradient(135deg, rgba(45,212,191,0.06) 0%, rgba(139,92,246,0.05) 100%)',
         position: 'relative',
@@ -89,7 +88,7 @@ export default function Upload() {
         </div>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.3fr) minmax(0, 1fr)', gap: '3rem', alignItems: 'start' }}>
+      <div className="upload-grid" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.3fr) minmax(0, 1fr)', gap: '3rem', alignItems: 'start' }}>
         
         {/* Left Col: Upload Mechanics */}
         <div className="fade-up" style={{ animationDelay: '0.1s' }}>
@@ -110,7 +109,7 @@ export default function Upload() {
                   }}>
                     {i < step ? '✓' : i + 1}
                   </div>
-                  <p style={{ margin:'8px 0 0', fontSize:'0.8rem', color: i <= step ? 'var(--text-1)' : 'var(--text-3)', fontWeight: i === step ? 700 : 500 }}>
+                  <p className="step-text" style={{ margin:'8px 0 0', fontSize:'0.8rem', color: i <= step ? 'var(--text-1)' : 'var(--text-3)', fontWeight: i === step ? 700 : 500 }}>
                     {s}
                   </p>
                 </div>
@@ -155,10 +154,17 @@ export default function Upload() {
       )}
       
       <style>{`
+        .page-container { padding-left: 1.5rem; padding-right: 1.5rem; }
+        .hero-block { padding: 3rem; }
         @media (max-width: 900px) {
-          div[style*="gridTemplateColumns: 'minmax(0, 1.3fr)"] {
+          .upload-grid {
             grid-template-columns: 1fr !important;
           }
+        }
+        @media (max-width: 768px) {
+          .page-container { padding-left: 1rem; padding-right: 1rem; }
+          .hero-block { padding: 1.5rem; }
+          .step-text { font-size: 0.65rem !important; }
         }
       `}</style>
     </div>

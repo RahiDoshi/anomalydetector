@@ -28,11 +28,10 @@ export default function Dashboard() {
   const normal = (data?.total_transactions || 0) - (data?.anomaly_count || 0)
 
   return (
-    <div style={{ ...MAX_WIDTH, paddingTop:'2rem' }}>
+    <div className="page-container" style={{ ...MAX_WIDTH, paddingTop:'2rem' }}>
       
       {/* ── Dynamic Hero Block ───────────────────────── */}
-      <div className="glass fade-up" style={{
-        padding: '3rem',
+      <div className="glass fade-up hero-block" style={{
         marginBottom: '2.5rem',
         background: 'linear-gradient(135deg, rgba(99,102,241,0.08) 0%, rgba(139,92,246,0.05) 100%)',
         position: 'relative',
@@ -72,7 +71,7 @@ export default function Dashboard() {
           </div>
 
           {/* ── Visualization Row ─────────────────────── */}
-          <div className="fade-up" style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:24, marginBottom:24, animationDelay: '0.2s' }}>
+          <div className="fade-up viz-row" style={{ display:'grid', gap:24, marginBottom:24, animationDelay: '0.2s' }}>
             <AnomalyChart normalCount={normal} anomalyCount={data?.anomaly_count || 0} />
             <RiskCard
               anomalyPct={data?.anomaly_pct || 0}
@@ -82,7 +81,7 @@ export default function Dashboard() {
           </div>
 
           {/* ── All Uploads Table ────────────────==== */}
-          <div className="glass fade-up" style={{ padding:'2.5rem', animationDelay: '0.3s' }}>
+          <div className="glass fade-up table-card" style={{ animationDelay: '0.3s' }}>
             <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', marginBottom:'1.5rem' }}>
               <p style={{ margin:0, fontWeight:800, fontSize:'1.1rem', letterSpacing:'-0.02em', color:'var(--text-1)' }}>
                 All Uploaded Statements
@@ -147,6 +146,18 @@ export default function Dashboard() {
           </div>
         </>
       )}
+      <style>{`
+        .page-container { padding-left: 1.5rem; padding-right: 1.5rem; }
+        .hero-block { padding: 3rem; }
+        .viz-row { grid-template-columns: 1fr 1fr; }
+        .table-card { padding: 2.5rem; }
+        @media (max-width: 768px) {
+          .page-container { padding-left: 1rem; padding-right: 1rem; }
+          .hero-block { padding: 1.5rem; }
+          .viz-row { grid-template-columns: 1fr !important; }
+          .table-card { padding: 1.25rem; }
+        }
+      `}</style>
     </div>
   )
 }

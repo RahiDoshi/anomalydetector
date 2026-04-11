@@ -53342,5 +53342,5269 @@
     "score": 0.137115,
     "is_anomaly": false,
     "risk_level": "low"
+  },
+  {
+    "id": "f552f16e-2228-466f-94ea-1a12b4ee76fb",
+    "transaction_id": "c5490e8b-75b1-44d6-b823-9fab78c62323",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.02046,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "a41c0125-d3c2-45bc-91a1-c9501b9f119e",
+    "transaction_id": "a42b054e-e5c6-4091-a38a-60dcc228d164",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3078c936-3da9-4368-9f6e-8bb1606041b0",
+    "transaction_id": "417ca48d-9407-4ece-9c5d-da9b0726dc39",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0c7c0493-4b4f-480c-8237-6a204ae4bda0",
+    "transaction_id": "f0a5a2a5-fb62-40e6-baa3-0a10e95c8218",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.147841,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "42fc0e33-8d6c-46b5-9cb6-adeb8603e7fc",
+    "transaction_id": "edba1df8-9ef0-4144-b1ec-b39c99623834",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8dbb7a4d-b05d-43c8-a1d4-50a5f98b6d70",
+    "transaction_id": "ea900f79-7be1-407f-9fec-2b35be6fb29c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b9e25057-3352-4e70-ab01-cc9ce4c36eaf",
+    "transaction_id": "28a20aec-ba31-4d2d-917b-ca789681ad75",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136761,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e86efeb6-2311-4e74-8260-0cf49b9ecf58",
+    "transaction_id": "c5f98561-61af-4d9b-9bf2-4741bcc5b9fc",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.139624,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "48c94797-8b1d-47d4-a62e-7c06b346afc3",
+    "transaction_id": "8b781dab-1166-45a6-b661-52d6da917bbe",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.058354,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "114a40b4-2c2b-4416-a67c-79c36d3dd4bc",
+    "transaction_id": "44ca368c-d31b-4b6c-811c-0df515d4925c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.000212,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "0d5250b9-f9ec-412f-afc9-3a605cbb123c",
+    "transaction_id": "b9b4954c-0ee0-4679-b755-fa1db65b9877",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.06034,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "776aee86-254a-40e8-b6ce-a5d7a13fc54d",
+    "transaction_id": "48914f12-e9c0-492c-945b-f15390b1581c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.055954,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "693afe63-8473-4468-8ec1-ed0e5b42357f",
+    "transaction_id": "d3520000-42cc-4ac4-9fb8-e917782c62de",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.150636,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ad8e5e08-10ec-4cb7-bf03-b6ebe9784136",
+    "transaction_id": "2193c908-18a9-4f4b-8e1a-b2428b0ead4b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.009775,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0424dcda-d6ca-44b1-9dbc-eed68d320dee",
+    "transaction_id": "d442d295-546b-4402-8d62-2245d37f0779",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.140868,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "74565af2-faef-44b6-b4aa-42bc21e2278f",
+    "transaction_id": "a19d985a-df1a-4bdb-b46d-7465b1bfa334",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.028687,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0a15cfbe-44ef-4ecd-b2b7-cc07747f4581",
+    "transaction_id": "91b50595-cf11-404b-b34e-7674e020093c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "75a7d0f8-f62e-44bf-9f4f-09d40bf085ba",
+    "transaction_id": "d9cab62f-0e94-4190-b8c8-cd510ed757da",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.028476,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "628a1c49-5043-4a28-9ed2-a3eca9c3c3cc",
+    "transaction_id": "1303d82a-1a61-45e7-9d85-6f57c00b2030",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.140868,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f9374983-7a41-4a80-973b-69756ac8d941",
+    "transaction_id": "bdf479ab-fa89-4948-b649-0477cecfe77b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7977eca7-8abf-46c2-a903-b5ce84ea093d",
+    "transaction_id": "d835ef19-9ad1-4399-8026-149d0ebaf1e2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "aab24e2f-29d6-4407-9203-6248cef0f2a9",
+    "transaction_id": "9434898a-16b7-48a1-b2cc-fb657b6b27fe",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.140868,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "949298dd-5641-4228-81c1-127f56ad6f34",
+    "transaction_id": "bbf109a9-31cc-4b33-b900-5966e66953b5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bd4ed251-1f74-47b6-b304-6ed24ffb8326",
+    "transaction_id": "2fad76c6-a333-499e-b0bf-d97448581099",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.140868,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d2d8c35e-1902-4cf2-a003-e22dd4181ec5",
+    "transaction_id": "81df1e86-8d21-47db-b6da-d1d528db6034",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.028329,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8f6e6ae9-9a89-4a32-957c-d625c3df9996",
+    "transaction_id": "db4d3ea6-d7c9-498c-9724-d756d9b8dcd5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4b0a0f60-7ce0-4325-818e-f37a205d39c5",
+    "transaction_id": "fca82925-28e5-41f5-b3cf-c58a8b00fccc",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.069705,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "77014457-be33-4a93-b1a4-8c842674b6cb",
+    "transaction_id": "0409f1f1-5e3e-4c2e-afe4-809040d3c670",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.144644,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6219bdc9-2f97-4d1f-8ea2-33f913cd2ef8",
+    "transaction_id": "56002fdb-da2a-4a20-8704-5a49b87e84d5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bb31ac18-660a-4fa1-aea3-9c772ae63c53",
+    "transaction_id": "9b0bdae4-2cb4-45a5-9ec6-308fab83e181",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c1fcae0c-4bd2-4d1f-bc6f-a2e74aef2f2a",
+    "transaction_id": "5c7b3f82-3dd6-4ea2-8c62-410173da1fe4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.028329,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "380200b5-ee72-44dd-8147-e59507b8a734",
+    "transaction_id": "3a07fb87-a0e3-4acf-bf6a-b0f0f12c8887",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ba87bb0b-d542-43d5-909c-2948b3c188f2",
+    "transaction_id": "f5f5fa41-8309-47e3-b4a5-50fdd7d3aad0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.028329,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4597fbd4-e900-4c92-ab29-471def89c48a",
+    "transaction_id": "cdc64f5d-094b-4e26-ba2c-8540b2b7c674",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "de0d766d-c326-40eb-98b2-92b7ba741348",
+    "transaction_id": "c20e68cc-b0f1-479b-ab82-3638eb3a93c4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8e965094-5754-4925-9f71-5eae58e9e654",
+    "transaction_id": "8a8b980f-1908-4cad-90e7-e63ea84405c7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.072299,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "906c45f9-8599-4697-a81c-393775c0bd7d",
+    "transaction_id": "c9d33e89-381d-49d3-bd5c-23bb3e9affdd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "eff329f2-6b18-4c7c-a266-5f403f2ce239",
+    "transaction_id": "ad509bbd-c965-42c4-9d98-73ae134f1770",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9f1ab85d-eeb2-44e9-a595-26d8e22b78b0",
+    "transaction_id": "3939d4f8-e890-4c13-965c-8ff8acf98d6f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4cf08015-1559-43aa-915e-4f96b05b0637",
+    "transaction_id": "78414a7d-d0f6-4bf0-ae1c-847d8d5f82e8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d9bd3f5c-1e82-4d8e-9185-cf8c3956eaad",
+    "transaction_id": "23278f24-aaf7-457a-95e3-d54a5f014fc1",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4e8e37a9-0040-48a5-85ba-de9ff4fc84f3",
+    "transaction_id": "d7450ae0-ddee-42e0-9aee-ac96f94ab662",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7d000573-b911-4d62-a926-4b6d430cedbd",
+    "transaction_id": "70800dcc-2a22-407b-9fd2-7e83959793a6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b7426971-5193-40d2-a42a-6f7723d7cffd",
+    "transaction_id": "f72ce262-6691-48af-a231-5cfd70f157a0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3a82f483-5289-4018-bb8a-1bc5b4ee7ae0",
+    "transaction_id": "626686d0-570d-4d9c-8cc9-abfb6af856d6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "86550fe6-bd39-4e55-9271-29556b39da0c",
+    "transaction_id": "0173cef1-1cc5-4e45-be7a-99bbfee67d56",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a2083566-7fd0-440f-bfd7-50e1be6b0f55",
+    "transaction_id": "4ce113ed-db0a-4a8c-bd06-c2bcc6c8dbef",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.000447,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "004b4644-8490-4e50-b7d2-bb0100243ed2",
+    "transaction_id": "c4df0c8f-ee5e-41ad-ac08-ea88e895e4fe",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "16460dcc-cd93-4096-b9a3-ab89f7ddebfd",
+    "transaction_id": "17af2b7e-7e14-4b62-ba01-9d6bb7f53fe9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.072299,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bbd06f8c-18bc-46e2-8dcd-7adb92db0a54",
+    "transaction_id": "da8329a0-60b3-4b76-ad58-befcac6c676d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "39593ee6-20a2-4321-a8a0-d30d3f76f025",
+    "transaction_id": "a15556a5-e325-4a76-8726-7cbfa635c479",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0e467541-9852-4af3-8201-e1f05b7838e5",
+    "transaction_id": "faf1d797-5498-42c3-8695-5acfad67ec21",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.161086,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "854faa2a-9f30-4a26-a563-e8b21e85e2a8",
+    "transaction_id": "c2d2bab5-03f8-4b49-aa2d-26492efe050e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.097901,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a9fcaf78-2c63-4b20-9093-b652a5bfe3f5",
+    "transaction_id": "7071614d-e1ee-47de-9b07-dd6875abe6d0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153062,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "26a8936c-7c20-4c0b-a33e-6d70f34360f4",
+    "transaction_id": "0b77cb27-47dc-452a-9519-3968e58f0269",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.032261,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a486f925-ae67-4474-9d30-4bcf24ecacb3",
+    "transaction_id": "b3647ade-d2e5-471f-bca8-918f7bd2725b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d4eae74d-abba-4935-b314-8defb69b0f02",
+    "transaction_id": "cc6585b5-a733-4820-aafa-3adf4dda1ed6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a51011ec-20dd-43f1-8cca-17c5d453be4e",
+    "transaction_id": "83e29428-d1f8-4e10-bdec-658870347f21",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "95ca5759-7137-4f83-9ca3-3a6f9c1cec20",
+    "transaction_id": "748a8bb3-b171-4a9b-a8e1-8ed781ea7cbd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1de87d9c-79ad-4c73-a5ba-d53353d830dd",
+    "transaction_id": "0654fa4e-df0b-4773-a812-60585c52faf4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "fa1a4031-59db-4d39-a765-dbca100dba92",
+    "transaction_id": "a0c0e43c-1d64-4e4f-9c3b-b60a0de8534a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9cb1caab-10ed-48b7-a709-c3e32d4113d1",
+    "transaction_id": "8ebcd826-4c10-4896-aca8-fdc05d8ef2ca",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b427d545-df19-4657-bb68-fa04eee5fd28",
+    "transaction_id": "6409c7a7-f84d-439e-8107-9782c01056a3",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15755,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5a14ffff-d38b-4036-9480-000469260734",
+    "transaction_id": "b12ead7c-b814-4bab-8ac1-5bf0bca2c6be",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.154109,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "af3d2156-139d-47dc-a719-35980775541a",
+    "transaction_id": "35eb6854-fdfa-469b-b0e2-2bf6049bbe6d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5f5b851d-e031-42dc-aa23-a3e466112878",
+    "transaction_id": "18e4c2d0-fc42-433e-b7a9-e601bd98de4d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136472,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d0293ca4-1f91-4a9c-8e5b-02fca26dcd8c",
+    "transaction_id": "a413e905-d842-4f6c-a562-577c85f3f40b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.06953,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5d9115da-043d-4eca-87e3-6e1dc1c1f8c8",
+    "transaction_id": "db4f88c1-d941-4735-96b5-4551c38a3731",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "30dc65c7-1008-4556-a02e-7164468057e6",
+    "transaction_id": "f53c5143-8031-4863-9cf6-159777a7313c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "73a37706-9c0a-4aa7-8b89-8cc511ed902e",
+    "transaction_id": "5ade48d4-c938-40a7-8903-a6629a67389c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "637a8b37-6217-47b0-b56e-fb7103c0bb60",
+    "transaction_id": "ed28bfe8-6c8a-4af2-99ed-f949580e93c5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "adf149c5-1b83-4960-b560-6b21e25dc7b3",
+    "transaction_id": "6e9e720d-ea6f-4b70-a7a3-daef79557489",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1f00309c-fc41-47d7-8037-2963a6c682e0",
+    "transaction_id": "e1c44cea-abe6-4644-91a2-3589d8625991",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6a184991-0c32-44cd-9714-07196380188f",
+    "transaction_id": "f7daa73a-dbb2-4b03-b472-6752ecb071d3",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7605d38d-aa6c-448b-a466-898dd079666e",
+    "transaction_id": "abe3552b-5768-4023-9c9d-213c7186e58f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.155856,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "35466ed4-bb1c-47ff-beae-1fa7738d5f25",
+    "transaction_id": "259e4dcd-4329-491c-9d0f-f4258aa68423",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "217a59e1-704c-4777-b2a4-aee638deaf32",
+    "transaction_id": "805957a6-b32a-4517-bd7f-a9db92da5113",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.147924,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "96f6d4ac-4a72-4594-b744-70b6c9f78cd4",
+    "transaction_id": "fd3991bd-790f-4cc0-bd65-ac673b6dd89a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0df6f7fa-0ae2-4440-80bc-a313d7b8bc75",
+    "transaction_id": "80662c62-d76d-442c-aa9a-c19be5f2379a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.060146,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8bc9e8a0-8f30-451f-9e4b-a6e82a7a8f25",
+    "transaction_id": "658efe4c-910d-4cf2-876c-992dfecdbed0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.028329,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b0eea2b0-1720-49c0-bff1-097e6ef2bafb",
+    "transaction_id": "5d77e3fb-5056-4650-9b9a-dc0c9104ad1f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d252141d-ccf1-4ae6-937e-63992e69681a",
+    "transaction_id": "b39b21b5-39ad-4698-8b5b-ef01480d33d3",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.010641,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8aa41227-c924-4aea-9c1b-6c192340f390",
+    "transaction_id": "19d521f2-6bee-4658-a69f-bcc339889e2e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d199e1d3-4fa0-43bf-929d-7753c9c747b7",
+    "transaction_id": "e12f9a53-0b1d-4a5d-a4c7-3fbcf980b15b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.159455,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b4bd758e-c1cf-4dc4-bcb1-84946f5cc364",
+    "transaction_id": "f149f148-f8a8-43ec-aa41-ff571ba15fbd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "75e9881e-0d9b-4d46-a07e-de72c66186ae",
+    "transaction_id": "f61ed70a-17fe-4b41-89b3-36826501c7f1",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.093595,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "47647294-1605-4ca8-978c-8ffbc0c2a410",
+    "transaction_id": "a677830b-fa53-4772-bc70-b7198c99696e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d4ea4e12-48ea-4bec-ad12-3a13def1301e",
+    "transaction_id": "e39633b6-4088-47be-b6be-46a0614ecd83",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e332a9a2-10c9-4397-ae8c-c6bd20f86d88",
+    "transaction_id": "88811fbb-243b-4c96-8000-c4783a2c7ca9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d792dd3d-b72e-4e95-8e9f-63995112d94a",
+    "transaction_id": "51be3c83-234c-4d0e-8ad3-a48d6f4c0aea",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.019237,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b8e62c0d-8076-4eb4-b9af-74d8b4877dfe",
+    "transaction_id": "a3177ab0-3da0-4480-8c61-1c8bd77b2dae",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9fd9ba01-9892-4f73-b91d-ce7bf801980e",
+    "transaction_id": "08936503-93a4-424a-bffa-63b4c473bb64",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.018731,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b53b16af-b0b7-4c9e-8bd5-70f62e565f8e",
+    "transaction_id": "e9a8ef7e-8445-4a0d-82b3-f19120ab1ec0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "836fe4dc-992f-4f63-8b91-65340de57f8a",
+    "transaction_id": "bde88267-2716-4301-b8de-a8b79343727a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "604706c4-805b-4677-b9cc-eb1db0064bcd",
+    "transaction_id": "61f62734-6ec0-421f-8c23-edcb1b31b144",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3ac68e0e-0a11-4fce-b2ec-ac212274488f",
+    "transaction_id": "760cf60f-f72a-4a5c-8ed4-ebb56937740b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "19fc0b98-6103-49ab-b9e0-9cf6013de43f",
+    "transaction_id": "e6ea63e9-ad48-4822-940b-abc18555d69c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.059485,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e0804b44-4d49-4c9d-8f91-de94b7c26ceb",
+    "transaction_id": "11a41617-32b1-4bbb-8c72-064a651420e7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.140868,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "418f437d-0db0-4491-bf16-becf2d6e3ba3",
+    "transaction_id": "020fa15f-2ed3-4911-88f6-1269dc4b166a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.095725,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ff5295fd-8aa3-4ec8-abd5-c1431654c467",
+    "transaction_id": "8271ce2d-6d79-49e2-968e-03d0b49fbd9b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.150636,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "95870b5e-be57-4ba6-aaaa-011c502278bc",
+    "transaction_id": "0286d980-fafc-4ab3-bc20-e1be91d1e5e2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ebf66883-d9ec-4fab-8fbb-109d74d25c6e",
+    "transaction_id": "178f022c-9ab7-4ff0-bb90-0d54f4969ea5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.138831,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b043f857-706d-4afd-8724-d861852248b5",
+    "transaction_id": "3d791433-1639-4c09-b1e8-aa7a1b532a63",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.139576,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "30d11a20-02e4-45eb-869f-f836627a3a3c",
+    "transaction_id": "ef8a80d5-2641-4d26-9cff-5c53ca1bc106",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ec03127a-29f4-4a9e-b7f6-bcf3a11eb545",
+    "transaction_id": "1a3e0179-3a71-4480-8dc0-4ffe18a661ad",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e1dbd323-f1dc-4cb7-b04b-b3551695c7ba",
+    "transaction_id": "4381ea99-5e05-4338-898c-0219da2b9fbe",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "da122103-69b8-4edc-9cc8-e60732c534cd",
+    "transaction_id": "b50c563d-20b2-412a-8852-32cd28bbb94c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3525690e-ec4b-41f8-98c1-4ccf2333c63b",
+    "transaction_id": "84156f98-3a9d-4891-aee8-94754e91485e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "88929638-fb1d-4c8a-b3f0-40ec8cf9a3b9",
+    "transaction_id": "c406b59f-a012-481c-b210-1e57699eda56",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "64d3addf-4b87-4178-95fe-6b0f6aa827cb",
+    "transaction_id": "70ae1072-ba03-4da7-89ec-b7e6ae43a698",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "96785a65-3712-4d42-9b4c-6c746e0beb64",
+    "transaction_id": "e98f43b9-8754-4959-bd04-186ed37f41da",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.055954,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "629fc787-6eda-40fd-97ff-009ce7872790",
+    "transaction_id": "be2f9a15-3341-4feb-b570-ea6842f09144",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d4042fd8-8b65-4519-979f-631ba0d95782",
+    "transaction_id": "c90bf1dc-2df6-4e0f-a4bc-791698c20a77",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.151046,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "471cb43d-37ca-468b-9277-57ab3cdc6873",
+    "transaction_id": "50ff0466-258a-4270-be4b-b491bfa0cf37",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a72c6679-159d-47ac-ad84-a120402cb234",
+    "transaction_id": "476c2904-0ddf-4334-b7fb-29f853b72d1c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0486ac74-5773-4bf2-9815-3602438bfd30",
+    "transaction_id": "d8c873af-24ae-47f0-80b4-217d6feccc7c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b5bfc850-f8d4-48bb-9474-1e24433f947d",
+    "transaction_id": "4d8ada29-c03a-4c04-9114-a42484ffa962",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137856,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0bad3e98-b7c1-4d6b-809c-f6dbea5cce53",
+    "transaction_id": "3c388da5-2d35-4f11-9590-b82ad20cb03a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "cd96e88a-2f1a-4cd8-99af-d4e9d4472571",
+    "transaction_id": "ff64c4da-e7f0-45c4-bfed-fed55982f2f5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5571a186-c1d3-45b7-b732-0d20acc51cc0",
+    "transaction_id": "2c3e2f27-eae4-468e-a5cd-f9a10290cea9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c20c0e5e-8a0a-4de1-ae58-377d9f1134c5",
+    "transaction_id": "8366ac62-fd38-4173-b3e4-7b54dd75566d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ed15032d-0233-43e3-8ffe-14807899f915",
+    "transaction_id": "f38a4fbe-185a-4c38-bfbb-6caf1360ee36",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "213425e3-833c-4d71-ba27-c961a3e656b1",
+    "transaction_id": "7af22c79-b2ab-40d3-ab24-6008e84631c1",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137856,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "69ec9e96-f310-4c29-81eb-9a6e64ce06e2",
+    "transaction_id": "cf62ae86-cf51-4987-921a-63bd6fb93c5b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e9e1d1e2-0851-4be6-abfc-bfe4fd26677e",
+    "transaction_id": "472e5a03-ee0a-442e-9141-bd57443e3ce8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.147497,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d30248a0-ef72-473b-bc40-a83207656b16",
+    "transaction_id": "0280d928-1d88-48c8-b267-b10477b8b251",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.145979,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "42150a2e-f942-46ac-94eb-98f36dc35833",
+    "transaction_id": "f8b0b7b3-5c4f-4a53-b1fa-9b3287fed467",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.138801,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "03980e05-164d-4184-adf5-3243d326dcbd",
+    "transaction_id": "0b97e698-7e14-4060-8499-546dccdff62c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.138801,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1b412991-1964-4154-9606-0f6ddc49f60d",
+    "transaction_id": "a9cc1fea-998b-4840-9c54-90c7d28bd8cb",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.066501,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "042bb5f3-79ad-4f7c-a4d7-e8d916155321",
+    "transaction_id": "a34738c4-2d19-4a7a-83d5-29c515b34c4d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ea431262-1fb7-4ed7-9e0f-1272dbd611d2",
+    "transaction_id": "1b7a9c54-103f-42c1-9f3e-9ef331ddc1e8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153062,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "93ad9ba8-6aa8-4020-a8d7-32bc9a51a881",
+    "transaction_id": "cde65d2f-1498-4245-aef6-dbea3d562189",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8ed3c82c-8ae6-4ce4-a6e6-2ea2c85e4867",
+    "transaction_id": "7beb0f43-ceca-4ed0-8664-96dc72cdc358",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5cf5c55c-7a29-4578-8cc5-3e36d2a24ed0",
+    "transaction_id": "b80ee816-ba60-43af-a49b-a06b29b0e6c7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153062,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "fcdd30e3-ee06-434d-8ac6-33e7ee8e5081",
+    "transaction_id": "4f7efbf7-60a2-4417-8b1d-5436b0f00f2b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.034257,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "ba96ae70-5390-41d2-abce-bb34582ee12f",
+    "transaction_id": "7c2eb23e-c948-450a-b1bd-60d6b0e7c435",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "71e26277-a51c-4c43-b2b3-810e0b425037",
+    "transaction_id": "8826879e-8830-426a-8565-55fa4776f60c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.060944,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8446533b-9cfc-47f8-80f5-5cd74acf8d3c",
+    "transaction_id": "e3ab0780-2b75-4221-b615-e330fe179162",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14989,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f34cdbc1-d1f4-4b93-8c6c-b078e974dc06",
+    "transaction_id": "13355cfb-afd3-416d-8e3a-fb4a69be98a1",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.009775,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4fca3457-855b-485c-8b47-856b2fe18e81",
+    "transaction_id": "3e1aa203-3ca1-44bb-976c-e8674082f378",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.070114,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "76a44f66-0173-48e7-9819-1e756ececdcd",
+    "transaction_id": "4dc0f686-6e69-47f0-8423-dd4cd4e4289d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.069705,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "ceca0ba3-8cbd-4f75-94ca-46d9cfe6d2b5",
+    "transaction_id": "31db60e5-41dc-4dc5-b918-3208455d1939",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.154109,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "fee5c20b-99cc-477f-8e98-9e7bf8a59fdc",
+    "transaction_id": "eb6898b2-312a-42ec-980d-132b30d33d48",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.145023,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9ca0b248-02dc-445b-a36d-2fab2e2d1f52",
+    "transaction_id": "18ac16f1-30cb-4233-9993-c0ccd25f400d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.145023,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e38f95e0-8ea6-43f6-878e-cd3f69364913",
+    "transaction_id": "c2e0394d-1c6c-4f2e-a6c7-1da0d2164959",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.069705,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "be957283-8d52-49e4-ab94-1378c512fd08",
+    "transaction_id": "97cad2df-84de-4df6-a658-b7c8da05d99d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15619,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d0eb93bc-b773-4dd1-a372-476d2ba2a105",
+    "transaction_id": "ea949e50-0625-4979-9e71-7a75e2d505fd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.145979,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bb768b5e-29e8-474a-a9fd-7e7c93b25be0",
+    "transaction_id": "b565af64-d4b7-481b-9f40-444fb8436746",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.138506,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "58720507-5e8f-412c-a4a6-85d72f06797c",
+    "transaction_id": "cc906c31-deff-48d8-9aa8-a24779807476",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153771,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6c7a4aff-c591-451a-bc57-d61e9f390aaa",
+    "transaction_id": "91e4e63c-2c9e-4773-9aba-10fea188c0dd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b2d90283-e737-4228-ac1a-7b62e36f549a",
+    "transaction_id": "1f17bfd4-7749-4a54-be69-215878df144a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.155856,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4b2de81f-d653-4357-91cf-ecdd1499c3ca",
+    "transaction_id": "d3f4e7b7-0ee7-49a2-bdbd-1681980a345d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a2bdc955-e01b-4c7b-ac79-63944398c198",
+    "transaction_id": "ec86f32b-5d3c-4a9b-8739-d23da98096e0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.145286,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2eb2f0ca-1417-4e46-a0e1-1bd24df3c360",
+    "transaction_id": "3b0e9a67-a33a-4dcd-b904-f359c01e1322",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "54d3b909-ef79-4096-a53a-a74dbf01b49e",
+    "transaction_id": "9c9abf28-cc24-475f-8c0e-b9b46a506c6f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ec2f9964-3583-4d2d-9c74-3328f808a41c",
+    "transaction_id": "9c03aacf-3684-48f7-9e48-4b4621a85b29",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9fe878b5-5125-4058-880a-54c20bb32a0a",
+    "transaction_id": "cfab8734-42f9-420c-8631-2fd4149b9fdc",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7cc67d63-ded5-4510-9e4d-6023003908d9",
+    "transaction_id": "ae59d432-c9ee-4c61-be03-243a058b5ab8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "57ea41d1-4585-4ef1-b7e4-40c45b21b394",
+    "transaction_id": "5ad4ad53-42fa-455c-910f-fbee7ccf38c8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4ef54ec5-6d57-4e85-8757-02b4cc554df7",
+    "transaction_id": "c9683afc-508d-4d7d-b25f-6579e7b71087",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3a54e619-6840-4004-a646-59193b62b7c0",
+    "transaction_id": "4f08a9d0-ee7a-429f-8fab-9cba5c52cd3f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.032311,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "cde61b3e-b732-45f9-81e0-fc9d5d728473",
+    "transaction_id": "09d6cebf-c327-43a5-9f3a-70462b9e8d65",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "72f40a8e-e688-4e39-aee8-cb3a5fbf7429",
+    "transaction_id": "4849240a-36f9-4e77-8051-8170e9995878",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153721,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "fd00c09b-1d60-4b3f-b6fc-a1f6ed0c95b7",
+    "transaction_id": "11c2734c-a33f-4e95-a3ce-f92a58f5e2c9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bdba3a59-01bd-4646-af8d-374cfbbf7e05",
+    "transaction_id": "c21418f4-8a1c-4b48-9729-cfa7088d0566",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c5063c29-a562-4f85-bfa6-9d9c8763948d",
+    "transaction_id": "fe064298-9109-4de8-963e-3973406b27fd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3791cc60-1427-430f-a7eb-cfec29d3b5b2",
+    "transaction_id": "5b910879-2f48-41e6-9875-6352d5635739",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f180cb83-4b75-494b-a8b2-dc109c81c41d",
+    "transaction_id": "1222e5a9-b218-40b5-bd63-50eecb7a897f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "123d7149-f7a8-41fb-86f6-00ebf4e02e67",
+    "transaction_id": "b57b67c5-09f2-4db1-9c41-b7a8abcc5d9b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1d506326-8f26-43c2-9ba5-0cb2f5356bcb",
+    "transaction_id": "d2a52cac-1908-47b3-b27d-66739c49f28c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.02046,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "6bc0bb54-81c6-4477-a3ea-cbd74990f169",
+    "transaction_id": "3d2a9214-90d2-4a76-aa41-cb1db185b839",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bbe53649-65fd-4e17-925f-d038062f3a17",
+    "transaction_id": "589ede96-8d3c-455a-b028-453b2c53466a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "48929d4d-580a-4e2d-8fcd-c77ebdd62e73",
+    "transaction_id": "f1e5c4fb-df3a-4c69-a066-5ace1e60a04a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.157949,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bea75a7b-b634-47f9-8c1a-a5801ffe621b",
+    "transaction_id": "a643e8ee-a2e8-454b-97b9-b6ddb7387ff9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e636ebcf-c682-423a-909e-fa8f7693d7ac",
+    "transaction_id": "578c082d-960c-4547-b3dc-f42051f659f7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.135218,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c592c6d9-b0e8-4d17-ace4-e03bc0b8ebb0",
+    "transaction_id": "672dac41-2f7b-444f-a466-ba00319b73b2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15045,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3589644a-396c-4863-abb6-6138498f3b95",
+    "transaction_id": "8a909e4d-03e2-476f-9d16-ce5648c17184",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3ba10c7b-59d5-4091-9084-982b5d7d813f",
+    "transaction_id": "25fa9ff1-f65d-4f63-878a-8c29902e84e7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134043,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f60d3d1a-fc84-4108-bff1-93f6d2976cb2",
+    "transaction_id": "460a4d46-4695-461d-a0b1-daeb8db9eaeb",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.07068,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "f4022681-8477-46a1-a796-5b79314df145",
+    "transaction_id": "6ebbdb4a-d9d4-4c28-a30e-04925d914df0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bbc33ab4-63e9-420c-a41c-4f6f975fe2ee",
+    "transaction_id": "bd4956b1-2955-4b2b-941d-3668ef63f4a5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1d9129c1-6419-45f5-84f1-62c6695a0545",
+    "transaction_id": "77eee444-2d80-42ea-8896-90a510beed40",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.032773,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "ee7faf1f-f023-48fc-9411-eb74c9dd5cef",
+    "transaction_id": "737ccac2-0a2b-43cb-a4a8-9afe4161cee2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15619,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d10f11d8-0bbd-40a1-90af-705c0fedc2ff",
+    "transaction_id": "3d4f1df9-4b7b-4389-b1db-59e0a9f5bc64",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.009912,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "3bbe414f-47de-4f83-abb9-cd50b4c6282c",
+    "transaction_id": "a13578cb-59aa-4d87-921f-e0e696208b53",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.008876,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f3772ffb-3c3f-4bd9-8258-339d01e65772",
+    "transaction_id": "151534a9-a201-4051-b890-41d5dbe52125",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.010641,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2a8212b5-6df5-4127-bb78-accda638deec",
+    "transaction_id": "85d285f1-d5cd-4f7d-b2af-00872f929f79",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.156227,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "14d71e52-c945-4102-b8de-aa06ced92256",
+    "transaction_id": "a192d0d6-53c5-445b-8802-249454383fc6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.077159,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6569cb01-d836-4fbc-af4d-12681eb0936b",
+    "transaction_id": "c0947349-dd8a-4d69-8c5f-19f65f601af7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "581effcb-0e54-4da9-a99a-4e561a7e14a8",
+    "transaction_id": "801a4d68-3072-4bc1-b94d-44c5e4f34de7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153771,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "de9fa11f-7b20-40d0-9adb-ff1d3d32db1e",
+    "transaction_id": "39455fa3-5591-433d-b593-83ea202d8576",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136472,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f3067f98-a248-4ba3-88cf-08030393a6a5",
+    "transaction_id": "5548a9b0-01f2-41a7-824c-8163023073fc",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.140704,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e2d77315-09be-4366-ae89-11d5a01bf0b0",
+    "transaction_id": "727b7865-ddfe-4cdc-9089-3ab8ddfe0362",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.057464,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "93d1fad9-9de6-4b8f-8912-59b61202eb69",
+    "transaction_id": "aaf6cd52-51a9-4695-b9da-d3cbfb448b7c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.034147,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "10f0848d-32c4-41d0-8d0f-77b4b8a0616a",
+    "transaction_id": "b34be879-e26a-4ea6-8adf-21124354ca3e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.156227,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d447b723-160c-4760-b32e-f9f571fc1a23",
+    "transaction_id": "c05b103b-418f-4975-a472-7f8775f32108",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.135417,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b8f50e40-ec84-4578-9d89-5d539deeb83b",
+    "transaction_id": "887c79c1-8485-42a8-9897-755d55031c30",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.108128,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d8ea2a1c-3488-4bc1-8ee0-417f85918da8",
+    "transaction_id": "a4375279-3ce0-49c9-aaf9-973b71244810",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153771,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b3add772-4649-45ee-a747-cd0b939399b6",
+    "transaction_id": "9e2a89b7-80c2-47ff-b237-c7324a54049f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.138831,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5137a5e3-4f51-485f-a266-c84fd31f0715",
+    "transaction_id": "03a0b55c-1b83-442e-8952-f5232979a848",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.138831,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "cecb36fa-19be-4909-a4b8-cdcf1ad90419",
+    "transaction_id": "55455686-4989-4a9d-8043-c6353a103d44",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "36a2390e-251d-488a-bbb9-553a817da585",
+    "transaction_id": "72b04142-fae2-4646-a59a-384af7c7a6b8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.158173,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3b785b7d-d117-4a9a-8e74-82413ab2aeab",
+    "transaction_id": "e93c1f10-624f-441e-acf2-35ce362f057a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "accf62c9-177c-4583-b0ee-44998fc5d37d",
+    "transaction_id": "e7989c5b-fb52-42f7-a700-433d65d2f377",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.147426,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d127cf90-d106-4ace-91f0-e483e3a31e19",
+    "transaction_id": "f65c5a43-862f-4565-84cd-6f6144863630",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "83cb363f-f590-4792-9459-6e115caa8936",
+    "transaction_id": "903c5ed9-e4f1-4785-b6c1-f7cfab12a06e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5d40c5c4-1c20-4009-bc1a-1265fb091b31",
+    "transaction_id": "6095de11-02b9-45ec-9cc8-4fb342769f79",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.060146,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "56c48d39-1800-4f60-8d7e-ded1782340ae",
+    "transaction_id": "53cf9249-ff82-45ad-a2f7-dc282c4ac29d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a6f9112e-1159-4ea4-b6a6-416ae22ca3e1",
+    "transaction_id": "149e6e52-fb0e-4eb1-8c6e-a26f9af931e3",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.092837,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e8febf75-5be1-468a-a71d-c8059d02408c",
+    "transaction_id": "9baa7b8f-3e3e-4331-b782-cff5fb29a0ff",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c52af250-9b28-4453-b72c-d3e7afdf0a13",
+    "transaction_id": "f5c65a7b-04ee-445f-aa6a-4fd994b1616a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.06953,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "dda8b4cb-9384-403a-a294-96914e58722b",
+    "transaction_id": "6f09b1f8-5871-482a-8543-ac2ff4ed4aae",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "99da2e82-c0f6-4183-947f-955942dbeaf0",
+    "transaction_id": "38f2181d-13e5-41c6-b337-04dd50f396b9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.135218,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "79eced14-f6dd-45c7-bde9-d4fb239cc2a9",
+    "transaction_id": "16a6d81c-1788-475a-8a74-9780e995c21e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.143997,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f190190f-c25a-42dc-998c-b4d5ad44eda5",
+    "transaction_id": "6cbb394e-0eb6-4938-97f1-75d090be2021",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.140662,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "cfa2ca2c-d859-47e4-bcdb-2ce40c8cce81",
+    "transaction_id": "1d0cb0d5-0517-4928-9703-e0e40b627bc9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.076869,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "e6c1c417-3bce-47f7-907e-365fa9d1e351",
+    "transaction_id": "cb5ac44e-9c91-43a1-a9a6-e3382e046061",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.145852,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1e38f5e1-18b3-4a5e-b558-ef9191689399",
+    "transaction_id": "1270088f-d8df-43ab-8d74-5b8ee7a2909c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6cf593f5-d460-4ad3-b8f7-850f32af9f55",
+    "transaction_id": "70e2b3e4-c9d3-473f-8254-0e2b9fe2ad43",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134043,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3f0283b5-de6b-4276-b852-8b6000ba7973",
+    "transaction_id": "bad27e9b-12d0-4248-a910-799ab1c2fd0c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "85db3372-0323-40e4-a738-e86d3b3a2383",
+    "transaction_id": "5c1e822f-a795-4223-a048-63980c069804",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.13518,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "fa5a6dc7-8f21-4007-9cf7-96ba1510706b",
+    "transaction_id": "bdab73d5-905d-47d5-84a7-73d78c1dea99",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.060944,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9353eff0-c658-40e5-8871-f40324f8f3bf",
+    "transaction_id": "0d5cbab5-7528-404d-8c88-5d3ff05dc6db",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "78a20ba8-d651-4049-b1b0-5b29e98a1c18",
+    "transaction_id": "2c9da1d3-f064-422d-8a08-667ba5ecfbf0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a508de5d-28c8-4c28-88c4-0f20cc8a0042",
+    "transaction_id": "78311981-fd74-4b9b-ae7f-85cb5a8fe5fa",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bc32d80d-3f8f-4e82-960f-1f288babe0df",
+    "transaction_id": "a37a6147-9758-487f-8ae8-df139b403450",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1a2fcb56-30b9-4e35-961f-149c09b6f916",
+    "transaction_id": "7a3e05bd-36fc-4be6-8834-4fffec0fd72a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bd6e516d-a7e4-41b6-ab01-a2459daeb518",
+    "transaction_id": "c430c03a-64f3-460d-acac-54858284f159",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.057464,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "cd1a8075-bb46-4a40-823d-ebe3eaef52b1",
+    "transaction_id": "c9a02746-e75d-4bd8-90db-ca6323b9ac41",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.057464,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4ca6eda3-a7cf-4298-8141-9892766de02e",
+    "transaction_id": "d7fb2bcb-3bae-4f5e-9995-58b7478c4831",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "437ee244-4b3a-4016-a8a1-3616abe9eac0",
+    "transaction_id": "bfbed393-b7c8-4d1c-b452-6b359e368278",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "81d32bef-ef12-4588-8df7-69450d702773",
+    "transaction_id": "87094c89-bfad-4e09-8e25-90f7c7ab31f1",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "04a00b51-d05a-42b7-a6df-13af456ff450",
+    "transaction_id": "bf18c67a-16d6-45bd-84e4-1161f067d854",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b553f1e9-47ce-4596-8a4c-9aa3a119dedc",
+    "transaction_id": "cfa43b69-1bf9-45ac-82b1-43fd6717ff3a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a0fc8b05-362a-4789-8b22-f4930566dec6",
+    "transaction_id": "67610c03-f7a0-4d8b-a3fa-ae6a3df158b4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d5f183e5-57e0-4b66-a57b-501945fffad3",
+    "transaction_id": "3c536d03-8249-48b0-947e-c4974d4fdae5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "50c57e94-42bb-4362-a936-c7383641a33e",
+    "transaction_id": "e9fc7f93-a568-4ecd-9e9c-26635d18bd5c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9ac13ed3-073b-49da-b5e3-457fc071fe74",
+    "transaction_id": "3f112e0e-cdf8-4608-98de-d23dded6afc5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f6629646-efc1-42bb-9983-11b29c532235",
+    "transaction_id": "86593205-7c2c-42e8-ac9e-dfea8c361a3e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.157816,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "822f61b3-d084-47c9-adeb-36807e7abeb9",
+    "transaction_id": "06a63353-0f44-4b53-84d7-6734b3c96a3b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d8b44450-5770-4bf3-b6f3-298b825add22",
+    "transaction_id": "c6a3d794-4a83-4c95-96dc-b0d8ce24f73e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ca6db56e-d796-4977-b3ee-9b6718e10f15",
+    "transaction_id": "8f53c852-bad2-492d-8acd-b3dc1a728408",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bb24a086-cf46-4e4a-a7c3-16a7b0f5f0c3",
+    "transaction_id": "b5f52050-d870-4ab6-8be4-d4b52a4f19e1",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "61662bc0-dc61-4106-ac5f-b6dd2daf5281",
+    "transaction_id": "1730527a-b71a-4ffc-8635-282b1928a953",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9fbaba6d-ba92-4f62-842a-c8c7bd974643",
+    "transaction_id": "85a5bd89-8f63-4ca6-97d8-40fcb79ca8f9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d00ef34f-a892-4f7c-a82c-29b04a8830d1",
+    "transaction_id": "a3802e82-700c-4011-8907-c7931de05a75",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.077159,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4dabdaf0-ab14-4efa-b937-fbf7c74152ae",
+    "transaction_id": "44e3553b-bc44-4edf-82a1-02f5bf5fb274",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.108128,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5edbb3b6-e9f9-4810-8ebe-8eaa734adb02",
+    "transaction_id": "439566c9-b370-4dfc-80d6-0bd24c6f7584",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.12998,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2fd16add-d545-40a3-a062-549d7a3e5dab",
+    "transaction_id": "2c26f551-0a61-4d94-8853-4ca40c8d0e5e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.144359,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "54a1859f-fb2b-4551-8746-3f0596e83505",
+    "transaction_id": "f8191e93-2b2f-4d03-935d-92d70de0b9d0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.161086,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "583d0e21-d7a1-4c03-91e5-6590d94cdd7b",
+    "transaction_id": "ba67486b-b93d-4e9c-bb3d-60c7cdb53414",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.161086,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3aa2761f-071d-4e6e-9759-1f52456bf826",
+    "transaction_id": "bdbc5140-9363-44d2-bf9a-4c8fd4131744",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4a37fc0c-c389-42a4-9374-29f352a8c131",
+    "transaction_id": "e18a16bc-9a40-4fb4-b8bd-25a4a5128d78",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.011245,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "7db27edc-25c3-40f7-b080-ce26e1bdc00c",
+    "transaction_id": "b9323c69-f285-400a-8925-76537aec1f84",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b3f4460d-0ef2-46b8-b112-f9fe31226c63",
+    "transaction_id": "c7d14128-3cda-47e6-b40d-37eaac623254",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d7b9d235-5675-4f65-aaf4-e87cb4d4f125",
+    "transaction_id": "22a27f75-e35a-419f-9a27-2a99d5300427",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a6afe4e3-3b99-4d6c-b7ff-6ca4840cec50",
+    "transaction_id": "726ceee7-91ab-4be0-b462-3d0bfcdbf287",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "35db0040-27a1-492c-8d97-c380e1b48abf",
+    "transaction_id": "315645bc-b34c-4702-b4d2-4aaab5281f3c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2514a0ea-1f7e-411e-af10-6de8a91f7e12",
+    "transaction_id": "8b6e8bf7-9056-4fef-8b67-0c4c8963705a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ec5c5e19-983f-4b7a-bb43-efbf2b42fa4e",
+    "transaction_id": "0845a444-ddf6-4f28-a8a6-345209e97639",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "be41f742-e8a5-436a-b190-cb8dadca059a",
+    "transaction_id": "283d0b1e-31f7-4fb4-b1b5-abe5774469f6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d24f1b13-2aec-4a8b-97aa-1fbe61f5ebbd",
+    "transaction_id": "f0cf10d6-8396-4ec1-be34-fa789a63de31",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "49c10925-412a-433a-9b46-a27f13557b81",
+    "transaction_id": "fd0dde98-1a78-4793-b4fb-a1837d8357a6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "dfaaa477-eed3-4a9a-a2ee-c37a36c0e491",
+    "transaction_id": "0b008385-8852-440a-8ba2-40cb052636d5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b09c16b8-2694-4fa5-a55b-11d9a43da67e",
+    "transaction_id": "5d36ec4f-1fc4-485b-9fa8-3d26c8dcb708",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "22d3eac4-815c-4b17-b3b5-31c3efb12c35",
+    "transaction_id": "1ba65cd2-fa27-4ef0-bfe0-37ed6a880673",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.13956,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "81b2614b-7bf2-4d60-bd76-711c2f481b2c",
+    "transaction_id": "0bf77f25-7447-47d4-ae09-709254bd8809",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c2d870a3-28e4-40e7-bd8f-0d1cfa5a0bd9",
+    "transaction_id": "d3f5afc4-0a99-43ce-88ac-8a1bf3ac12ba",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.138801,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "48fbd95d-253f-4e7f-92dc-9380225745ab",
+    "transaction_id": "8cc2e451-cf97-484e-bb46-da89543e6e1e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.147924,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "39844021-531e-4c1f-aa70-9afd524943f7",
+    "transaction_id": "32c9c26b-1173-4bc9-bdac-883ad56a22ac",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.147924,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7f5c5ce3-9334-41f6-bdd6-0d0b5670deda",
+    "transaction_id": "0bd99c27-38c3-47f4-8fb1-935d5cbf9870",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.147924,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8d519c3e-787f-42e5-9719-289997aa476f",
+    "transaction_id": "75eb8c99-864a-41cd-9d4e-c80f5c71ead3",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.151311,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8ce8a443-262e-4c1e-b4d9-fb769931dcfc",
+    "transaction_id": "9df0b8d8-3080-49f6-8a58-4935ac42c93c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.151311,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4d76161a-b651-4513-aa05-06004ec9441c",
+    "transaction_id": "394c709e-6c33-40d7-8b66-dd7e4e9b80da",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.151311,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "501eb858-1eb2-430d-a74e-197ae6317fd5",
+    "transaction_id": "634fba56-6186-405a-afed-284ad8c82b98",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.157271,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1a684c90-1fd4-4985-9b1e-baa72016b446",
+    "transaction_id": "75b33982-8355-4014-8e6b-5d4186d66060",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.157271,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9020c4be-85bf-437b-9227-5e3a01b7e9ce",
+    "transaction_id": "abd3696d-4aa6-4d53-9a04-0e1cc0738789",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.156227,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5de96ec0-7e0c-45d4-9aee-03000cbef127",
+    "transaction_id": "4d5f7369-e264-4d86-b871-b88b0fe5dabe",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.02046,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "7629b372-13d3-4319-89dc-71af799a9f45",
+    "transaction_id": "a1cd9303-a803-433e-bc83-b0741708bfb6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "45530320-5e08-413b-9c9e-d5d4b6d4d3e8",
+    "transaction_id": "109aacd6-9192-4f03-9560-d3532ae1ba40",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.028258,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "dcfbb2e3-8226-484e-b4e9-f2e4a5dcbfd4",
+    "transaction_id": "759edb38-968a-436c-ba61-fcd5757f132d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "821da908-f597-4afc-815c-46689261daaf",
+    "transaction_id": "d42ad730-74b3-4d97-9d5c-2156e17e2755",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.135405,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "01977cf7-9050-4847-999a-39b3ecfbb484",
+    "transaction_id": "43b4fed8-c747-4bd7-8ce7-4b4d942c7104",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5e58bc16-3562-4d47-935d-671675e94c2f",
+    "transaction_id": "c85c6a16-a975-4276-8485-d169787b105c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.072299,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d9f941a2-be52-47f4-9c7d-dd96b81ec525",
+    "transaction_id": "fb79c088-00d0-49f2-9e3a-136110ad9c06",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9135b02e-c42c-4a97-8f89-3f8b0cb11bcb",
+    "transaction_id": "fd030d2f-e2ff-4b25-990b-2b3689d9af96",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.145286,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "816e019b-c9cd-482d-af0e-42a2c97332e8",
+    "transaction_id": "f9eac507-36bc-41ba-9ace-2af67a626ca4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "33d5a4bb-ea34-4bd6-b412-2dc54df1ff7d",
+    "transaction_id": "3757f9ff-412a-4903-a60a-b9daa18814ac",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.02046,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "20c48148-d0b8-4195-9c6d-b415e782c7a1",
+    "transaction_id": "beb61c3a-27e5-41f0-b575-5dc49e2c7018",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "05820cf1-f41a-41c9-a2c3-80d7d294a011",
+    "transaction_id": "5e7617c5-ade5-4cc5-bf29-f929dc58b9fd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153771,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "eb0ca9c4-d9f0-4095-b83f-e8a82e247c95",
+    "transaction_id": "b34ee302-8d25-45c3-8c36-1080def2ac2a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6a48d0ee-9cd5-4ff5-8480-06a653385050",
+    "transaction_id": "18ed8164-6880-41ad-8008-e742f43e20a8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "23c919bd-10e1-4e4d-9df7-06b431323532",
+    "transaction_id": "20f5243b-54f8-4dad-ab73-d0dd79fb97d4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d21dd9ac-1fc7-4e1a-ae92-e817917eb8f1",
+    "transaction_id": "af61ed6c-ab1b-4e1b-a38e-06a010443805",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.032143,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "13d80db9-b331-4346-9b4a-79f92b351eee",
+    "transaction_id": "5738850f-42da-4642-8b62-35c13c7d60d6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8cc9b47b-4349-4ef0-9ed9-5a861da8070a",
+    "transaction_id": "77a838b4-cc3f-4dca-a2d2-00462232e57d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.081792,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2d3917d2-cd67-4717-8619-159943d9baab",
+    "transaction_id": "6c3436eb-7dad-4599-b065-4c7d5e45efff",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "afff34d3-2ad9-4973-93db-c53f39de4c55",
+    "transaction_id": "6df47c7b-d26e-499b-80d0-3fefd3af8e45",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4548ab21-c7e4-480f-9103-4c8945544612",
+    "transaction_id": "52e52548-3483-4140-a17b-cb0a2bc847a1",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "762147d2-1d80-48bf-aa43-0c1b175507cc",
+    "transaction_id": "6e930901-5428-458c-b859-16d3c4f06810",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.156475,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b0c831fb-24a7-44e0-869a-72dfc88e8183",
+    "transaction_id": "3d970801-7d23-442c-b405-8076f114e6fd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "be4cb596-7fcd-452d-bcd5-412b99f2a40a",
+    "transaction_id": "6644bee5-9b6c-42a9-b8ff-e8ca6e4efd0a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0770b7fa-e519-4cff-bc4b-2d9e6dd10d2c",
+    "transaction_id": "b482b59d-60b3-40c2-ac83-773c459a691a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.111188,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "40d2c079-5f76-46a2-a157-f3ec27002c39",
+    "transaction_id": "ca27bf40-fce8-436c-b531-2bc48c452b13",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3e526ac7-4e38-4785-8695-21a55d7709a0",
+    "transaction_id": "35bdc195-18a4-4716-9721-d21b73246272",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ffb0a2e4-a109-4829-aa88-7a85ef13ef2f",
+    "transaction_id": "6108307c-ff03-45c3-bd8d-47289f204de5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.143997,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1dd21c9c-e511-4516-956f-d69b989dbbd4",
+    "transaction_id": "5a56a16b-255e-4af7-9b38-fddc002cc8cc",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.143997,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "924cbcfb-2b16-4b47-a2e5-cd404bfd5eb9",
+    "transaction_id": "71cf320c-00cb-43e3-ab7e-c8f82354fb68",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.076869,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "9d7de968-aea0-446f-8139-cf367934429e",
+    "transaction_id": "8c057845-60e0-42d2-b8fd-fbc8aa8409b1",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a96f057d-686f-4cee-9c3a-9960d931ff5a",
+    "transaction_id": "0be522fe-d6f0-4672-9d3d-0705e15c7d2d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.117003,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4fbf011e-3b07-4940-b7d9-97787138830b",
+    "transaction_id": "f02e0fa7-cc20-4f89-a773-94bc181975e4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136472,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e6f289b7-3d73-44c9-9406-516977bec441",
+    "transaction_id": "22db28d4-325c-4d02-ac6d-7f12593feaf6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b32df79e-16bd-4154-91d6-180dcc7a37ae",
+    "transaction_id": "5678f224-c337-4477-9aa7-3646dc58dd10",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.154109,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ebba0259-2e14-410e-9fe4-3e6d6c86f399",
+    "transaction_id": "e1f34e5e-9083-42bf-853a-d5f918d953d7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3c66a04b-d86c-4117-9fac-7870a67c2080",
+    "transaction_id": "afc6e41e-b8e1-401d-b986-c409d284b177",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "07db1832-9133-4366-b28c-d6b02d699373",
+    "transaction_id": "bb4db566-0381-443e-ad42-56517f3b07c3",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "68aaf2ed-2765-4927-9fba-6d5d8763994e",
+    "transaction_id": "b7211dcb-25b8-44de-9e93-d9aa1ef78473",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6b3179b1-730a-4e6a-ad17-78f4a1eb3192",
+    "transaction_id": "1c11bbf5-ddfb-4d2e-a4e2-f338eba7c523",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.028329,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "42509313-56ba-417d-b533-c29bf8eee274",
+    "transaction_id": "a97dc49b-9f6e-426f-a775-3a408abb2e3d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.060944,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "499cf76f-0d2f-443b-9fcf-ce25da982431",
+    "transaction_id": "f764d893-971b-4923-b345-187c58667c6c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.034678,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f64835c2-9eeb-4168-9bb2-9ccb29416f29",
+    "transaction_id": "e65de2ee-1c35-4dda-b46a-0ba56d736c2f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a9ef99d8-7f0a-458c-824d-28f9e2e7322c",
+    "transaction_id": "878f3fa2-3557-491a-aacb-88e91cdded3d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.159455,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ebf0a0ff-439b-4a70-aaf0-af1a7ddbb92e",
+    "transaction_id": "a7707057-fd8d-4edc-9f8f-fb2bf7945110",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.138801,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b3bdbb25-034c-424a-b4de-241433fbf2f1",
+    "transaction_id": "923391a7-d3c4-49b1-b483-b76ed3cd8c53",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "be55c146-4076-4e1f-8065-0ba3a2bc4ea5",
+    "transaction_id": "21b64b7f-4c94-456e-b7e0-84b3b10cbc53",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15755,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "cd5ad812-ed0f-46ae-8466-a261315c1ce5",
+    "transaction_id": "f86cee92-9df0-47b9-b0ab-21418636de35",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "cf0bd9b2-c3b4-4226-972d-6b550721e514",
+    "transaction_id": "a06dbbaa-6f8f-4068-9afa-49acc142cddf",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.160461,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d67996bd-8f56-4872-85c5-4e995a74224c",
+    "transaction_id": "28e92a91-6038-4035-a0f9-3188078d43ed",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9d9cbaa9-3c17-491f-8487-ba2792de849c",
+    "transaction_id": "b57760cc-4845-4218-ade9-b7b0b05bf7b7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.057464,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6f20c4d9-dceb-493c-997b-88383e5087eb",
+    "transaction_id": "a89dbac6-03fe-451c-b2b5-2b4719e58738",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "aed30cd9-567d-4210-abd7-365ea18ab137",
+    "transaction_id": "bae6d77b-e803-4e92-b709-ac1d1b37a277",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.057464,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ad0add2c-9ea3-4f76-b952-32f0567ded13",
+    "transaction_id": "03029324-dd64-4755-82b7-4784a3ad5280",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "82927ff0-bb13-4858-a98c-487a1f529fe9",
+    "transaction_id": "3657f9c3-7d64-413c-b9b8-9bc692698ccd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.157949,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "fc40619c-4ed1-4c99-81ce-b49dfa091f1f",
+    "transaction_id": "3e7a81e8-3688-4426-a069-076aa628d383",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f7f2206b-2e1a-4f99-b3d8-0342220cfbac",
+    "transaction_id": "da2c80ec-23d9-4df8-a3bd-273a3fdd8810",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153721,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "70167b9b-0e0a-4a76-8bc9-7432a295cac2",
+    "transaction_id": "79a76ba1-6484-4d11-8205-4fe47d3e2538",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c5e1842f-9cda-43b7-9556-c335873918a5",
+    "transaction_id": "b369b8fa-b560-4ab9-826a-19e7a43a85ab",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "106bf8a3-0930-4ee9-bcce-ecbcac2f924d",
+    "transaction_id": "ad6f33be-b538-4470-ac7a-864002b094fd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.157949,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "70e1ef51-9022-4adf-b895-f3c0ce418bec",
+    "transaction_id": "75b13a37-690f-45b8-8448-ddaee2e20f08",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9071b967-50f1-4c41-b5e8-7beddaef87be",
+    "transaction_id": "d1dbd90e-f342-44cd-a803-37c9b8559a2e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.154109,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c1cf5e7b-38e7-4210-8622-fa80eb0940de",
+    "transaction_id": "fe26be4c-1f00-4063-89c4-370bd7360bce",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8e90a9c9-78a3-4594-95fc-7e5d48ff4dcf",
+    "transaction_id": "18478ddd-0260-4059-9025-7ba957b52de0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.148543,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d4271bf5-39b4-4648-a894-633dc9dd8a22",
+    "transaction_id": "e5cf53f4-b692-41e2-8b67-1f61716523bc",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.076869,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "a7caf1f4-808c-441a-8885-d1ce2b8371ae",
+    "transaction_id": "186f3114-a828-46b9-976e-3e3f2db9f9e0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14989,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "31d621cc-bced-433e-8025-da14abab0f0a",
+    "transaction_id": "4037a5ee-896e-434c-b011-e5ac6293b92f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14989,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "fcbf6982-c4ce-4241-b725-cd0ccfa42cf5",
+    "transaction_id": "cacfbe6a-dd5c-4d16-a2ff-171a85991dd9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14989,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4aae3728-b640-496e-8eee-8a6643533c56",
+    "transaction_id": "15a1e9e1-d8ff-4638-919c-173bf2f1cd75",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.150636,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6a8333f2-9d06-460f-9860-e5453a7be874",
+    "transaction_id": "afc3fffd-0951-41bb-82d8-fd4812c9a8d3",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.140704,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2a704421-a9d2-4cd4-8e30-74d67f33c36c",
+    "transaction_id": "b9cf8789-402f-42b4-bee8-c03aee5d6a04",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15187,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a9c45cff-a0ff-4b04-b5b0-e585719abe06",
+    "transaction_id": "a8e58620-a784-4705-8e90-bd3878828878",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137856,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "43d0dcc2-790a-4f4d-8d6b-0eb6270cf5f6",
+    "transaction_id": "8bc7dfc1-3327-48b6-aa53-3785e918425e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "97e072a8-733e-4d63-923f-97e8f1c38f4e",
+    "transaction_id": "1cdab661-186e-4457-a174-d3288580ccaf",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14989,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "70f6b466-695f-4182-9372-4382d25b765f",
+    "transaction_id": "3ee93b36-b67e-48b2-8ec4-4d47e745916f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e127cf03-5f6b-4353-b5f6-923732fae6ac",
+    "transaction_id": "6354e78a-883d-418d-93aa-1367fe200401",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.106122,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d9e89056-fece-4093-b630-3ed43e57d272",
+    "transaction_id": "606c2276-4c6b-40a6-b44e-0c004b542eab",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "452538fa-3c91-4ce3-a49e-5d5a58e24518",
+    "transaction_id": "b83732cc-cef0-4286-9f9c-554c771086db",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14989,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2af742ad-2ae9-4b76-b414-176bad6ca823",
+    "transaction_id": "9ebe31d3-84ae-4124-a455-9ee6af9f7cc8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.012898,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f3f41240-aa5b-485a-bdad-42df38688c07",
+    "transaction_id": "0a108528-adc3-49e0-a8ef-8648cb2ecdca",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.008876,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7850562b-ca87-40be-886a-fe0f15d96af0",
+    "transaction_id": "b9763abf-5270-491a-b444-262b8aa5d026",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.104121,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f7ced3f7-b893-44c1-a471-54139c98a8a9",
+    "transaction_id": "aff60c32-4135-4f27-97af-0580dd7ee79b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.056141,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "801c44e8-6ada-4107-b22b-7519fa473554",
+    "transaction_id": "293cb0a1-5b9f-4793-a5cd-5629d052047f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1dff44a9-be9e-42ac-8318-02f4fa9d2da3",
+    "transaction_id": "9d42adc9-cf59-4937-a535-886e9ebe0188",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f006ee3a-d676-4b33-9686-68a54bfed230",
+    "transaction_id": "98a97cde-d1f0-430a-9b67-cd771036db00",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "547cb8c9-61f8-4b0c-b71a-e85bb4eb0de4",
+    "transaction_id": "2516babf-5195-475f-add6-292e940b7698",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ace41dbb-a73f-4100-be26-42e2f6576e0c",
+    "transaction_id": "0195927e-2594-4caf-a180-74e5c5aef9a7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3718a29f-3e0f-4162-9608-5fddcf87335c",
+    "transaction_id": "1b8429a3-959b-4f11-b631-a2adc9528bcd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "583813d1-82ec-4a34-a1d5-ef49630d6f55",
+    "transaction_id": "c16830de-5227-4abe-b964-dd26b1644f1e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ed5e5c88-7563-4570-b7b4-88d729a6e82a",
+    "transaction_id": "ec734110-d9d4-481e-b4a0-214381fa3620",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1e049507-39bf-4380-9758-94dd704268ff",
+    "transaction_id": "9bccefd8-ab7f-40c6-99dc-09ba708d9b03",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bcad4bbc-84c1-4a0b-b157-2114c2b01878",
+    "transaction_id": "6c638dd0-7044-410c-be5d-d490a9d2cbc2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "35604e0c-104a-487b-a7b6-53371e5be1bf",
+    "transaction_id": "dace01bb-8c90-4880-9910-208e67ae3303",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "401d2b26-7974-4d5c-938a-ed3cb63388b6",
+    "transaction_id": "7876ec17-e5e8-4381-9ed6-0713c448f628",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "cc51e2b8-0eff-4ce7-af90-500917177889",
+    "transaction_id": "2d067348-7830-4a40-aaca-5aeec076532d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.008876,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "df7376e8-c691-489b-9741-5b9726f0403f",
+    "transaction_id": "50e7b648-6c4f-45a6-a872-4db9f964d57b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.008876,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "636165eb-ea8c-4820-8ff9-3192169589ae",
+    "transaction_id": "b8c6f6ae-e4c1-4f1c-bc04-de68611c395e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134043,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "89b5c5bc-48c8-498f-aae0-3a12b63b78ac",
+    "transaction_id": "5fb30a11-d322-48b3-895a-c2b1b2c0e309",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.13518,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "65d7d6f4-cf68-42b5-a28a-f65dc3964a03",
+    "transaction_id": "9ea9be19-053a-4dfa-92f6-fc25bb1ce26b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4c1622e2-339d-4492-8f7a-678a0034e77a",
+    "transaction_id": "f771c583-5d3f-4d0b-996f-f94c41bae625",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.135218,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9a580ab1-4a90-4185-b97f-a7c869930bcc",
+    "transaction_id": "24d45567-f7c4-4313-9e1f-65d35357594a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7e1b318e-930d-4994-bb8b-8ea0e9a65614",
+    "transaction_id": "75a2ce13-4f3f-4933-9674-15290cd00973",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5fc3b15c-52a5-4771-9b6e-b0b4ac184f5f",
+    "transaction_id": "8f77c53f-dcf7-4927-ac0e-be6585a7ab49",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b4bcc3ae-3cb4-4622-aeae-bf2cb441145f",
+    "transaction_id": "43ae217a-47bb-4188-9bef-8910915be9e8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ae4b33d4-9231-4053-bbeb-1191aad435f9",
+    "transaction_id": "2d1b8412-6d39-4c99-90fc-11080a1a00d6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.035647,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "2d2324a4-6b94-46ee-a067-95db0b8a5dc9",
+    "transaction_id": "768be102-ad45-486e-9531-bf5a7835b1af",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d7ce68dd-5791-4261-b28f-7fb862b43e0f",
+    "transaction_id": "5a1e21aa-7661-403c-91a0-8583e96a3b34",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.139624,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f990f218-b4f3-4303-8363-989b3ab13a47",
+    "transaction_id": "18c6ee88-6cd6-48bb-a37b-c325184e0d09",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c497e4e4-a037-4fe6-b36a-04336652a2b8",
+    "transaction_id": "53a07375-15ce-4059-a683-f0ec4494ecc6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "45d3c94d-724c-4f74-b12e-15957de9a497",
+    "transaction_id": "8eb048ed-9336-4473-9ada-010da7480f62",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.027252,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "34637be6-ac6c-4b89-948c-7c41d2633493",
+    "transaction_id": "b5cae236-cc52-4d9b-bf95-2311c68e390a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.035647,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "cfdcc148-4a3a-4f27-8cbd-99fe4b250e21",
+    "transaction_id": "cc05d8a7-53c4-453c-8a00-4f0e0a239869",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0cdb97e1-744c-4011-96c6-d1677cec4a41",
+    "transaction_id": "ec087644-fb6e-4c31-9d7f-3c9d73ac9a99",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c78ebc13-283c-440e-9453-03b4bb04400a",
+    "transaction_id": "0a85e557-b120-4e07-9579-5b045b066ddd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153771,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "45951342-e092-4674-bd76-78dc7494d228",
+    "transaction_id": "13ba650b-46ea-45e1-9b78-ef6eb6fc187e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.048318,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6f49a992-b0d6-414d-acce-23343abf2486",
+    "transaction_id": "04c62ba9-b2da-48f9-ab5b-e3c2b00371d7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.055954,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "37976ce8-fdba-4f03-8d70-5f5f1306c70a",
+    "transaction_id": "2e045c1c-955e-47ac-976f-1b70db40d072",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3693f0c8-b57b-47a4-966f-e969e1ed1d9d",
+    "transaction_id": "9cb190e5-7530-4040-b7a1-a682774d974f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a5ef9df7-a3d6-4ab8-b7f4-804ff6be49e6",
+    "transaction_id": "c8ff4176-bcda-4f90-8b6d-ef498d232dcd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.063231,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "2b6ae571-d41a-4f65-9036-ebd2c218dce1",
+    "transaction_id": "1e625ed1-6fdf-485c-b35f-58c492a3bea1",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "462e2434-6f64-4fe7-84db-9e6748327393",
+    "transaction_id": "72ddf638-84e6-4b64-9a23-ca1d8131fd01",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "927e73de-9683-4220-9d48-256e56f71bf3",
+    "transaction_id": "0987d973-0fb6-4b96-b3b3-e09080d0840d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "299b2bdf-c84a-467d-b136-368c69d7d8ee",
+    "transaction_id": "d708923a-d5d3-4ccd-a254-885ffd542ee9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.031513,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b9ade387-d21c-4d55-8b09-e205f0c7dec5",
+    "transaction_id": "857f99f7-761a-4e1c-83fa-48940cf103c4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.035647,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "27936cd4-62d5-4509-a3e9-c5ac6fbb5546",
+    "transaction_id": "082aadf6-1fd9-4608-9758-334951da3277",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3a712fc5-ada1-491f-bf72-32d027456e75",
+    "transaction_id": "2c842f27-a1a5-41a8-94c6-f6a9473a8762",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136472,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "71d9063d-0ca8-4190-88d2-2e07f0714ab0",
+    "transaction_id": "05d595c0-c7fc-4266-b572-a9f218c7310e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.010641,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6267c6f1-c391-430f-803d-61ee94105584",
+    "transaction_id": "15e64007-a7f3-4f1d-b1ea-692ddb1fd93c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.147497,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d5441e71-0afb-4999-a78a-d040978feb14",
+    "transaction_id": "9e37bf9a-1a63-49f0-8255-11194109916b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.132241,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ed3f9cfe-4aac-4609-a8ee-3f960f2397fb",
+    "transaction_id": "d9346733-e8d9-4eed-bb3b-321ee687f3c3",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7b92299b-9ff0-4b1b-871a-4aaa62bd85e0",
+    "transaction_id": "abf84de4-ec08-4956-bb03-2b4a6f502a58",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "56dcfe64-8d54-4ca0-86f8-26dc29da3a81",
+    "transaction_id": "b168303b-30e8-4a18-8a36-bf3af53e60d1",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3b9e3719-e912-4733-beda-49de62d53c55",
+    "transaction_id": "693fd4bd-08e5-4def-901e-57745cd35696",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.156601,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2a49a827-ffaf-4078-b9f4-81f1e4ed2777",
+    "transaction_id": "683c6c4f-56f2-4033-a7fe-550ecf943673",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a140fda5-fad8-4ea9-b4bd-0eeef804a594",
+    "transaction_id": "4ccfd4b8-a692-4250-85c8-1f8d77b68f92",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7d4621fe-6cb1-4e64-9501-130f3e3a8850",
+    "transaction_id": "5bb8a2dc-b676-4ec5-a672-7f6174a592d9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e83b7f1a-ce60-4b16-b8ca-834ce7681f93",
+    "transaction_id": "5047bc7d-ab2d-49d3-a463-277d46d4cbd5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.095725,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9433e879-bd8d-4f4d-a124-9405533d63b8",
+    "transaction_id": "949a4bd7-f300-4447-96c2-8e90e7cb3a72",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a01e1f35-e7b6-4718-85f1-d5da6686e9f7",
+    "transaction_id": "3fc5991c-f82d-4f81-8cd1-e51aaa029912",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.069705,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "f7ea42df-fe16-4f98-b1a6-838adc79c66d",
+    "transaction_id": "daf02c8f-2c4e-4fe4-bb74-50fa929199ca",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.057464,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0834a902-d2f6-43e3-8219-c42aea392d7a",
+    "transaction_id": "24be945f-c5e8-4ec3-9349-acd021f5d185",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0742c631-d86b-4ac2-91e8-2c2341e17a91",
+    "transaction_id": "f65d591c-d206-42fd-9c70-e0d78a8e4be2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f3905726-50b7-4db8-9d57-9493cb349f2f",
+    "transaction_id": "4417c2c4-5639-4af5-b413-6367f2bb97fb",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136761,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d687c727-171e-49c9-b8d3-0f1a78ce59f5",
+    "transaction_id": "458912f5-b30b-47f1-9dcc-fca59766c1eb",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.139624,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b55702a0-4e83-42d9-a983-337cd80766d8",
+    "transaction_id": "5ebf1149-a939-4417-87a3-a108343429e9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8e4bafdd-1573-479f-ba85-9737dd294b32",
+    "transaction_id": "6ac26c64-9693-4880-9d0b-92bf418b1750",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "56613319-3f2c-43dd-bc28-d529c90b9a2a",
+    "transaction_id": "94be9a58-7054-4d01-b360-36019a5d9daa",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.147841,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f1276f26-1324-48df-9de5-0e6c610eccd7",
+    "transaction_id": "5feaefd7-58d1-49ba-b99f-a0990080673b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2f469414-f8b1-40d3-b5e9-e3ae006d226c",
+    "transaction_id": "ec80b057-a71a-46c9-9bd1-3e5935598772",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15045,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b03e9c77-2d6d-4709-9e7e-1476bc0a662e",
+    "transaction_id": "638d5076-c832-473d-b86a-77ab61c94bf5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "742802c6-efc0-4641-afdb-b26b8b6b6d3c",
+    "transaction_id": "974605cc-eb72-488d-89b3-343998ce47d4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b348d75a-7b5f-436a-93dd-e7da71a9b0f2",
+    "transaction_id": "5f53880a-d90e-48cf-99ef-9baef843b3c6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.072299,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d1e9e86e-2eca-4f9e-93c1-99a04a544274",
+    "transaction_id": "7e076849-9289-4951-9c79-f54101aec01a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ab8425e3-b2bd-4af2-b983-24788943d1b7",
+    "transaction_id": "bcaed95d-3f63-4be3-ab7b-3306d944a0d4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.072299,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "132932c3-d88b-492e-9403-099f083f4601",
+    "transaction_id": "05512370-74a6-473c-a32b-97c85b597b6d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e0b3ab87-4f25-48b6-b1cd-2a249ad5913d",
+    "transaction_id": "d4c44cd5-e86b-435d-b88b-3b55d4654b64",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f87a52d1-3bd9-4a81-8362-16219a96fbf2",
+    "transaction_id": "79f9ba0c-3e68-4856-a625-cb8dd8e8e538",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0fe3d1eb-9ba8-4ae5-bc84-4883380240d0",
+    "transaction_id": "4fd017bc-2fb2-4e73-91db-2d0f5ffd9fac",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c5b41d93-7a36-4f06-b3a0-00cd15b1d5c7",
+    "transaction_id": "d744e42f-2e7f-4af0-a916-d6a83e789bc8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5f0361f1-64cc-4e5b-b7ca-51b4221fe108",
+    "transaction_id": "c02bb903-dc4f-4737-a408-3557f331174a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1abd16ef-b58a-48d4-8e44-fd724274fb86",
+    "transaction_id": "023f0edf-7463-4450-b204-1c7b4ba3efd9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d5f4db18-ff08-4665-a609-1c7a96482d69",
+    "transaction_id": "bcfa7e7c-e25e-4212-8819-3c455320310d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "99425670-319f-4df7-9631-2349106c8cc5",
+    "transaction_id": "18a9ebc9-a26d-410b-8238-5704bbbdfc53",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15755,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7b95d87c-ee73-4e10-b0f3-3f26585f80fc",
+    "transaction_id": "b186b1db-28ca-4356-95bb-9d25a27ef7a7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.037764,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1151cb14-f3f7-41f1-9c5b-b56f0d61664a",
+    "transaction_id": "41de80b0-871c-4cac-b740-4ca5880365bf",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.034678,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2dd323a5-3d98-44e0-b5be-6eac33fa2d4f",
+    "transaction_id": "9e86f6f9-d5f3-4685-8609-181c7150bc31",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153721,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "69f96ea6-8bf7-4b9e-8de3-0d25c6f6936f",
+    "transaction_id": "753a524e-624f-4398-92ec-64e78ffac0b2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1edfb987-f519-4ace-a12e-0e49e0ce27fa",
+    "transaction_id": "5756d5f0-03cc-4782-a217-41e60b48e58f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "85b5d97f-f02a-497e-bc40-32787f6067fa",
+    "transaction_id": "a00504cb-bcd1-4f3b-b49f-8858e842e09c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2bba54c6-8b9c-41cc-bbde-d106305f34dd",
+    "transaction_id": "6f68ffc1-121c-4858-b04e-dd368da0b997",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c00964ac-28cc-480d-b282-180338471664",
+    "transaction_id": "d157b5f4-b797-4e04-99fe-f0b90250567d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.036576,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "19dddda7-a25d-4965-9c94-4052c094e173",
+    "transaction_id": "fdbbbf05-a00b-459f-8906-8aff2c236b9d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "17ea2513-465a-4a7a-a45d-e44644aa9ab4",
+    "transaction_id": "bddd2805-0e54-4395-bfd0-3d1d9bb84499",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5c417381-37f8-49bf-b27e-24fe81447c53",
+    "transaction_id": "ba81f21a-a839-4664-acfb-2d63e2d370c8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136472,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3e634f2e-34a2-4c32-a6e8-1ce795adab2c",
+    "transaction_id": "ada4865f-e2eb-49f8-875d-93cc168816bc",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2732a928-89f1-472b-b443-2eb6ae3084eb",
+    "transaction_id": "d754e2c5-2d6c-4b43-8c8a-17c0543ab67b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15187,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "80de0164-8dce-4812-901a-6bea9c80f10f",
+    "transaction_id": "bc95ce90-0fd2-4105-a22e-3e6356340732",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3fd3247a-82cb-44d8-8fc4-930113616f5f",
+    "transaction_id": "f3a6e057-78a7-4e19-87e5-d89763fd7778",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.148543,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8209059e-1231-495e-b655-2730669b82b4",
+    "transaction_id": "aea19239-f44a-4e3d-b1a7-61d5fa2d8f3f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134043,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "41a42814-6ecf-4693-9520-520264d7356f",
+    "transaction_id": "f9dfcc2f-824c-4427-b842-dc402511ab56",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d8c01eb9-c8af-485a-87cc-37111690453b",
+    "transaction_id": "89617d95-3a8d-4ea8-9716-f54b2cf0851f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153062,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c8992435-cdb1-4269-8655-4ed1d3d3d8a6",
+    "transaction_id": "2770dfcd-26aa-45d4-bf41-ed92c55ddf26",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3064d0c7-f702-46cc-9648-447e072e4a5d",
+    "transaction_id": "dec42dec-37fb-4609-a1f6-7cacce5708d8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0b594ab9-917d-4d19-9749-e0518bec3696",
+    "transaction_id": "565aa107-d314-453a-9cc2-947713251db5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "00eb0338-47e4-45d9-9404-da7623c63594",
+    "transaction_id": "49a134cf-a6f5-4a6a-b0ac-5d119f8a018a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153302,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "42ce5cb2-ef51-4f66-80a9-eb68256395bd",
+    "transaction_id": "5396412d-5857-498c-ad52-25d61721a51d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.120155,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "79193b29-a320-45a3-9596-830403713f2c",
+    "transaction_id": "9e0ff507-eea5-4605-be37-17f574f26d0b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15619,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "36bd6d44-b99e-4f2c-92da-532b01d9311c",
+    "transaction_id": "97b35bc0-a008-4e93-af5a-148f62cea068",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6bdb7134-3caa-4245-af2e-4db39e0307d1",
+    "transaction_id": "895f9726-f73b-446e-a1f2-acad75b37bf6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3ce48ec7-97cc-4301-9ac7-da8f58eb8ea4",
+    "transaction_id": "8d76cff2-3482-46f8-9f9a-165ad6b4f3ed",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.0465,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4ae1324d-0113-4573-bc47-9a1638e1fda7",
+    "transaction_id": "f6e40dfb-631d-400c-b411-c281c8539ca6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ab5b10ce-60ac-4eb0-a44d-5e6194d50efe",
+    "transaction_id": "2d2d62be-285b-4119-a1c6-b5465e170718",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "84b6176b-981b-49af-b21c-9694c3f65c0e",
+    "transaction_id": "59570d24-0002-492d-af7d-bfc85b8113c9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "30b498cb-8bef-451e-b34e-1a2949908043",
+    "transaction_id": "0849b3bb-e1dc-40d1-8fbd-78becbfac124",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c12854ec-7c84-42d1-9867-3b601ce4065a",
+    "transaction_id": "ecb8d178-3ccf-4142-a696-c77173a7d1b8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.028258,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "47cb3f28-25c6-4839-823e-3fe573a2178e",
+    "transaction_id": "ee01c102-d463-4862-98c8-d4b2aa848161",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9a46d80f-b93a-4cc1-a3c7-fc81e143586b",
+    "transaction_id": "b43ef476-a430-46b1-b008-ab527e47f8aa",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136761,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4a5ce66a-6562-4e39-88bc-64d0d56520be",
+    "transaction_id": "e95fcd23-1bbe-4440-a270-9e570a44d5cb",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.144926,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8349bf70-3302-4afc-bf26-4993ffef5b8e",
+    "transaction_id": "c6324253-fa2f-410f-a055-15af75db165d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9e25b3ff-2a7f-4c61-a5ef-7fa499b812f7",
+    "transaction_id": "622178d2-6821-477c-81af-ed9e0da33332",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.06034,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e393bbbe-eb34-404e-99e9-bf3b15cef0ab",
+    "transaction_id": "ac51668a-8e66-4031-a8cc-a034af0e2388",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e283a11b-df62-4c0b-a399-78ee98be44fc",
+    "transaction_id": "91a08b7c-163c-4ff3-b848-30fdbe15467b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7d49f766-9fb9-45a1-beb0-f00513a4cae9",
+    "transaction_id": "35e1b90c-3989-4e6c-b267-639ccda695e1",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.061957,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8bd579cf-5d6a-4e6d-9b95-f3ea36497b63",
+    "transaction_id": "21cb78c1-3fb1-4c36-92ea-5a7bdf219794",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14632,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4dcf2b5d-4a10-4a08-9580-cff0da19e8d7",
+    "transaction_id": "a69d4e6b-9d60-4e2a-9c84-713fdee1c606",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9a4b8999-0dc9-4c6b-acad-f79a5d2f6b03",
+    "transaction_id": "afaf6be9-6222-46ea-80e4-fd377f504d28",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f806bc30-4da1-48b1-94ab-a4a868a0391c",
+    "transaction_id": "5ee95e1a-4b57-4f4b-914b-9ccdbcd010dd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "dca1466c-9c26-48a9-bc9a-9f3a1231c29d",
+    "transaction_id": "924a4944-b7f2-402b-815b-54a694914d17",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.028329,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "91db4833-0982-42a3-90c8-a124403b248b",
+    "transaction_id": "0b930842-f7c2-4d6b-b52d-c58ab7b084c5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3d463f98-b1d5-4e4a-a65c-8450cb460c51",
+    "transaction_id": "2b970c36-229a-4d85-b71a-97371c1a889a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f4e59ef2-5a9e-428a-95d9-095be2ed812d",
+    "transaction_id": "1ba6fb23-f55c-403e-9a77-1682b17939a7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137856,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9f2dbdf4-8c0f-4f7f-b678-29973347fd5a",
+    "transaction_id": "056f38ee-6449-42ac-81ae-c415f702d1e5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.095725,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a5c78375-b326-4c69-9c16-d19c7d85f584",
+    "transaction_id": "82a3073a-c7cb-4a0c-8603-47d587722a21",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "22c6910d-fc8f-43ba-aa36-d290177afcfb",
+    "transaction_id": "4e6b8d87-347d-4b79-bfd2-3884924f5b8a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.069705,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "63f3710d-ce3a-4da7-a923-cdcd657781e1",
+    "transaction_id": "15359f51-9184-4292-9116-f8eb8561c275",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "26d2e252-0c43-42f3-b158-31a804a4a926",
+    "transaction_id": "cc2cc34b-b6e3-469e-ae51-b0789fd54233",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3f3cbd4d-4dea-43f7-9bff-57ef859604ea",
+    "transaction_id": "dcb360f2-f61b-4a6c-b447-a2546656e9fc",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.060284,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "158ad2b1-20f1-4736-b70f-adbde69f1998",
+    "transaction_id": "53da6a40-1aab-4273-9a4a-537be93b96a3",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2ce56405-5fc1-4036-a5ab-e9b544641710",
+    "transaction_id": "0656da7e-e4a7-4e8f-80a9-740d24f3e685",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.06953,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "35c933d9-06c6-4cad-adc1-2f395dee12be",
+    "transaction_id": "e721719a-e02a-46b0-b3a0-6763fa25eb7a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e44914b0-b105-42c6-be75-ca984775f56f",
+    "transaction_id": "ad280cbd-afa1-4a7c-8063-35ca7365ecff",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.095725,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7b5b9818-b11a-4f0f-ba4c-6da0e80d9712",
+    "transaction_id": "a6d43e63-8dbc-4367-8b71-c37b19bdfdb0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "170fb600-a790-404d-901b-1b2961fd5d55",
+    "transaction_id": "4a427bf5-a7e4-4e74-8775-b1ae8b4e57a6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a7f1353d-17f8-4a2f-acc9-285b6558edd5",
+    "transaction_id": "a82405b9-5871-4ec2-aa94-79b8dbcf0dda",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.06953,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "bac46642-f1a8-47b4-bf24-e7567d95334a",
+    "transaction_id": "21fe18d8-4f4a-492c-9b01-e6793ad116d8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.095725,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1b2c5477-8c6b-4029-8859-1c7723654bb8",
+    "transaction_id": "5f31ccba-c977-4b6f-a17d-14305b26393e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136472,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "47424700-aa2e-4192-82d6-585fad5c5e1e",
+    "transaction_id": "a8b2b6ee-3e2a-4337-b306-fa3043a2d8cd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.03461,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "76dfc21b-58cc-4942-90b3-fde79b3be17c",
+    "transaction_id": "6b04b112-b56c-4cf1-9292-c622b6672527",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137856,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6d5dc3d7-2a25-48df-8fc0-96273aaac781",
+    "transaction_id": "8ae79cf9-2fcf-4a5b-98fa-89fb6ad6806d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.156227,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "80f1536f-ef85-4f55-acf0-e02194d3a434",
+    "transaction_id": "60b8d668-eebf-4a3a-b14e-45c958bd5a5c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.017292,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "5bae5d44-233d-4519-b7ac-4600bc4c296b",
+    "transaction_id": "f885cf5c-df67-4fd0-a35d-bc03d7abb4d6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3f21db8e-7378-4252-8945-63903943fa61",
+    "transaction_id": "5ddb1be1-2824-4879-a112-fd93d7024ad9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134043,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2a1deb40-9b55-4a5d-ac60-a41276992258",
+    "transaction_id": "e8bdd1d9-5d71-41ed-bae0-c802ed86d5ab",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "161c9400-2fbd-499f-b147-b4f15f20ea2d",
+    "transaction_id": "8a88b347-9738-4b94-8a7c-6418342f5486",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.145286,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "555e6b1e-0432-4670-bdec-2071a39f5fbc",
+    "transaction_id": "85105863-34bf-4822-9bd6-0946a04803e0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a51f031a-d82b-40a0-a042-6866d241d65f",
+    "transaction_id": "bb6792e6-3240-4411-a84e-b7f98d6e3bee",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e6909ce2-dbf4-4626-990f-0145a436626a",
+    "transaction_id": "7c573da9-7ae9-4925-842f-6dbb72388c6a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "70edc9f8-4f0d-46b0-a0f4-51d615361ab7",
+    "transaction_id": "8c9624ff-7c94-423a-81bc-472662fdfe65",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f179f2bc-21d3-4358-b240-ad322924f15b",
+    "transaction_id": "dd78040e-abde-49c6-bedc-15752104a87a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.159455,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "807f547c-333c-43ea-a0c4-577c0529c483",
+    "transaction_id": "c75df2af-c22e-4093-916b-2347de07736f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.060284,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b74a5a64-b9bb-4342-bc21-4b2fd9af09cd",
+    "transaction_id": "223d570d-7d39-4ca0-b3b6-f4016e95aebf",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ea6c4843-0385-4d8b-8c70-e3509d2dc479",
+    "transaction_id": "94fc8255-17c1-43a3-85ba-1287fb99b2b0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.060146,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b428fbed-4298-4b0f-9352-b50a25c8173e",
+    "transaction_id": "3b4cdb22-4d3c-45aa-8ece-48e4337ff43c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "71c23448-8d97-4d00-b499-c201acc1f50e",
+    "transaction_id": "2147e246-14a7-4c39-836b-79e8dee4d861",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "91e85d60-6b67-4838-b578-fb61434ac81b",
+    "transaction_id": "bafbc05a-4d4f-4044-a646-20c7adc2b760",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.140704,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "50d71fef-4629-4e0f-972b-d848d659c912",
+    "transaction_id": "e939a282-1902-4bcf-8b72-8ea323b8d5f5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14632,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "05fb7e7f-2f29-43dc-9a2e-f9e37d48e20c",
+    "transaction_id": "90a9cbf5-48f9-43f9-b663-f07783ec9c3e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.14632,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ac7d4ceb-6f43-4c13-abbd-4d42d9694b43",
+    "transaction_id": "45cc708c-61bd-4eb4-aa04-a117e5fb941c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "492359f1-b2ec-4565-ae1f-1f712e17097d",
+    "transaction_id": "57cd8ef6-881c-49b6-bdc1-682f292ab8f6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f6dfac74-bfed-4dfc-a3c6-d49275530c5f",
+    "transaction_id": "393d1b8a-7606-4f49-9cc2-1beeecd89521",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "717d683b-1202-45bb-b7c9-f69e19140f37",
+    "transaction_id": "4ec0c60c-9a98-4bae-97f9-78c3c57fac89",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.150636,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "db438a08-19c6-4ed5-bfb7-fb05492116ef",
+    "transaction_id": "7a7ef672-4376-4658-ac58-f2ef9efb1bf7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.135405,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "02764813-eba0-4f7c-adb5-cf485da18c79",
+    "transaction_id": "18bb0372-918b-4a66-a79f-c95ce0f84c9c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "baa48022-0f20-47a7-a970-f40a702e4ddc",
+    "transaction_id": "0948e086-1c0c-494c-8196-4e195f582c77",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.104121,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8341bb08-8f57-4af9-a728-9b601d2e7914",
+    "transaction_id": "18a09d6b-cc9f-4730-893a-4e9706156338",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f0fa991e-5860-4ead-b006-0e169032d70f",
+    "transaction_id": "1679cd45-0198-4bf1-bc9d-1e1a37d09172",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "13d48549-31d9-418c-8038-87805db28111",
+    "transaction_id": "117b646b-bd3c-4771-a40b-40ad87ee058e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.138108,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "896b0925-740b-4bfa-a96c-75c90b1cc2b4",
+    "transaction_id": "fb298d2f-e1d9-4dc5-aa2a-dbfc66455ee7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.155856,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "07ffb1f5-db80-4035-82b9-697236f870f0",
+    "transaction_id": "5af7d23f-0632-4613-94db-b616b46c944d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ac63bfd2-ef1e-4186-834f-32602319623d",
+    "transaction_id": "dc53f08b-cd04-4ab5-bc92-f3bc675a82ed",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.155856,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e422425c-ffa7-44bd-a548-088a2010c37c",
+    "transaction_id": "f77d3412-f601-40a8-87b4-49b5cb6eda73",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e76cb850-9790-441d-b569-7036ee3e5ee7",
+    "transaction_id": "b11bbc0d-e8c4-4bcd-8f0c-a9cdaac7977c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e513a758-2adc-47e9-93f5-d6719d2368da",
+    "transaction_id": "85080985-1350-43a2-982c-9455c3b1fb3c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.156227,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "50b53757-dd92-49d8-b55d-8e3855932233",
+    "transaction_id": "6ce35d7d-f913-4ae5-b05a-424b87843315",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4be32635-9762-49ce-bb27-ed64285467cb",
+    "transaction_id": "3a284bb9-2d7f-48df-a647-cb7899b55c4e",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "faec3cd9-d9e0-43a3-8fff-25bfc456814c",
+    "transaction_id": "e7684065-e8f9-44f3-8af5-1b912ed6f6c9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b2064cfb-6213-4b29-a109-7a24d41e71b0",
+    "transaction_id": "e5b89ca2-143d-491f-ab81-e1e2af5f287c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4c50291b-e348-4610-b5e1-30c24638e3d4",
+    "transaction_id": "2064933b-5724-4fc4-afce-be2be0d35c93",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3714632b-72c0-4ea3-bcc5-cda7bf2f6f21",
+    "transaction_id": "2a90b68e-94ae-4db6-a568-5ae2ad386e02",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a8d836dc-fbd5-411b-a900-1f8da1cf686e",
+    "transaction_id": "a152d170-b140-4105-907f-949c5e82713a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.156227,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e7a12e75-fc64-4a70-9cbb-b570f24d861d",
+    "transaction_id": "592047e7-95d5-4caf-8e49-71c736ed49c2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "fb3cf0d1-b061-4338-8a02-b9058ec757b2",
+    "transaction_id": "c1d94106-f51c-43c8-8bd1-707da4955749",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.069705,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "76326a7c-07f5-45b9-8722-e347d76502bc",
+    "transaction_id": "df2e4258-766b-4405-a4be-45fd7c46354a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "86d37714-60f8-43e3-b890-73773f15cfd5",
+    "transaction_id": "883f43cc-848a-412f-831b-b77e5c6e48f9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6d954aea-6dfc-4acd-a897-48dea333f400",
+    "transaction_id": "fd10efb2-2012-4184-b03a-184daf20df7a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "05a5445a-14be-45d6-b3a1-62d125a08c27",
+    "transaction_id": "87be5c43-bcd9-4326-b701-e7942701b04c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "cebbeb0c-0ad5-442e-ba00-53e361152c25",
+    "transaction_id": "cd031f22-473f-4b2b-aa20-3279fd5b2f7a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5f297a9d-aa76-4835-ad89-e2b647c0e909",
+    "transaction_id": "c00f383e-6160-4304-8c68-3afc0fa06f58",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e6f0cfcb-036e-4198-ac5c-8f4d938f6594",
+    "transaction_id": "829032e7-c671-4246-a186-5dfc50d8003d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.072885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c9daf39d-00b8-4436-ade7-efe7437442e7",
+    "transaction_id": "2a862eb6-8fea-4034-981e-83b3edd25b0b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a5799117-a6ee-407d-ae03-678876b8c7c6",
+    "transaction_id": "f6cdcc8e-682c-4789-b577-803410c40022",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.06953,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "27a8dc4d-1b5d-47a7-9104-e27082664527",
+    "transaction_id": "868cbfc1-6857-46a5-95a2-c8145898fad0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "10943877-d4e7-44b2-a51b-6069232c7093",
+    "transaction_id": "b6ebb2b6-3494-4e41-ba89-63270eaad584",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.15216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "48152665-dade-46b0-a036-e1ab7663c650",
+    "transaction_id": "8df6672b-d6bd-4cfe-a4de-c9be41f1ee0c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3777ac2b-4482-4e15-bdef-be0c01385cca",
+    "transaction_id": "3271713c-392e-4dbc-875a-19821f038c74",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d0ab4923-0299-4580-be9e-3e343175cc04",
+    "transaction_id": "b0f4b027-19b8-482f-bd9b-4621fd83ca8f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "33843a8f-287f-4b8f-a34d-70ba4ef0a11c",
+    "transaction_id": "8f4d1fd6-c4d6-458d-a4d7-56d837204202",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "78d811ea-cf86-4ccb-998a-79c67c769a37",
+    "transaction_id": "b0f86407-e227-4d37-8665-e59c30425558",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a1279650-5c06-4098-9501-8b7f1f221174",
+    "transaction_id": "2c603225-3673-4c72-8aa7-141c191ae686",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7b77ecc5-a4fe-46c0-b141-4c3200a6f41d",
+    "transaction_id": "962e7069-5254-40e5-b444-d7df36f276e8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.060146,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "379c608c-2a30-43aa-92e9-98b779e721fc",
+    "transaction_id": "97971ad0-07f6-4c9b-9a8a-21d929da2003",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.147426,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5011fa52-1bc8-410e-9090-3849241371e1",
+    "transaction_id": "a937f68b-1d4e-43d9-b287-0d9e68b211a4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.156475,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f27674ae-2b39-472e-9475-8e70b10700a2",
+    "transaction_id": "ab35158d-3db4-4413-a1cc-693698688417",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "40baf1dc-184e-426a-8a95-8f11abf0081d",
+    "transaction_id": "1a3b69ef-62ff-46a8-823b-864e33faa589",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b54e6198-88bd-4b40-a8fd-a0ca2f5deb5f",
+    "transaction_id": "41de4ad1-8c22-4f0d-b5eb-6c67761f985a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "52e7f499-0d79-4687-a753-f9a9690de676",
+    "transaction_id": "234041fd-1032-41a5-88fb-0d24215a2f77",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.071779,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "643a869b-1f31-4335-afe0-63d828a84eb5",
+    "transaction_id": "617a1f53-1bd9-4bbd-b002-5f96045d5412",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.145286,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a166a382-9313-4ce2-81c3-83f3f80d4275",
+    "transaction_id": "d518fe8e-a82b-4ad8-a990-3e4a8065a3b0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b0091563-b2ce-47bb-a7b5-cd18d8a75b45",
+    "transaction_id": "66ad176f-7207-4857-8a8c-5cb2fa92ceb6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.145979,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "64043cb1-940b-4346-9262-e22c1a6bef18",
+    "transaction_id": "1478b332-9071-410f-84b7-921e3cf7ffdd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.157949,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3a035041-cde0-4107-aafe-77cec78cf21e",
+    "transaction_id": "1fc1657a-3426-4cf8-aab9-04ebcc67c767",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e4789b69-a7ac-4737-b149-3c8b5fa1f72f",
+    "transaction_id": "f8fb9efb-62ef-4534-93dc-c1733f652b5a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b6152e18-661f-4736-988c-711d4781d788",
+    "transaction_id": "32e7bfe4-b2c4-4e17-b2b6-bad268a76352",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e459ee0f-6443-4e75-af8a-60fe95beabd5",
+    "transaction_id": "89d2b9be-97e9-44ca-9dc2-5d57ddac9e87",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4cc1185b-5dee-4fc6-88e4-72526312b8a3",
+    "transaction_id": "24922bfc-89de-490e-9813-7096084868a5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.135405,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4b908ac7-5d1d-44ab-bea6-c120114c1267",
+    "transaction_id": "96735baf-f58e-4c55-9144-4ba111491ab3",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "56379cb9-083b-49f9-a52e-10763b9671f6",
+    "transaction_id": "faab1ba6-5483-4889-8b81-11bc9388fd92",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "77382a93-bc33-45fb-9803-44b5950eafc3",
+    "transaction_id": "a6a3c862-437b-4a47-8c4f-12f4c0bcfd0f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f8b93d4c-f2e0-4703-8d19-15ee5ee18eb5",
+    "transaction_id": "b9163643-8f44-45cc-b090-c70dd0492848",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.144359,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "934dc060-f76a-46c4-8159-e4261c81e366",
+    "transaction_id": "9e63b0ea-cb4c-4269-842c-520cb5e49f5d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6695558b-1b69-44f4-9aff-1b70701aeed6",
+    "transaction_id": "69979d84-eb04-4ba2-b8f2-9c634c48c835",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.156808,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "f4167bc2-7991-4a22-a126-c09b1f442f49",
+    "transaction_id": "1e94fcb1-a076-4630-b9a4-c5af0b1f4fb2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "21888315-8cae-4733-9768-34d24a254ad8",
+    "transaction_id": "02fd6385-4c2f-42f6-89b8-f8cbb1a4acf4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.06216,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "de6ed030-3967-497b-ab9c-d5252581a2da",
+    "transaction_id": "d01f56e6-13d1-4ad7-8223-047aa109688b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "909ab1d0-4ad9-450f-be0d-872f588d969d",
+    "transaction_id": "e0f90e9f-28b0-4f42-8828-0ce8cb2ff9be",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.135878,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4591c84b-a90a-4dff-aa02-ca2973ce0016",
+    "transaction_id": "cb837d3f-5183-4499-837b-d376c045253f",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4b1461ca-40c7-4f82-81fb-0e96d038ae4d",
+    "transaction_id": "b04aa6f2-d791-48e6-960f-5ecf38efc4ec",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0aac333c-2223-416f-8e6c-ef02dcd1adea",
+    "transaction_id": "32a83f05-7214-4660-b25a-6b0c5802c2aa",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ce3fcf4f-2552-4f79-901c-6275541947f7",
+    "transaction_id": "4066f82b-65f7-49de-9574-a5cbc55d33ed",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.059485,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "18b2972f-0d22-4aaa-830b-61e1e5ff210f",
+    "transaction_id": "19be2612-d26d-4c25-a300-ba1168f1b4ec",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.13518,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9f9a60a8-6f5e-4f46-9f58-2316e4d1670c",
+    "transaction_id": "e9d2a522-320d-48f6-bc6c-6eb3ef428161",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3739b1e7-396d-44ed-9735-dd8dc9a83e9d",
+    "transaction_id": "e1988a0b-6991-4685-b945-7401552007dc",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1ccf5f23-daab-4606-b28a-debf47c315d5",
+    "transaction_id": "023dbbbc-8809-4afa-8b6d-271c1b78dfad",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "c3336172-7d03-42fd-8044-7d92159ac218",
+    "transaction_id": "2d602755-3349-4c07-9a36-ecce85a6e755",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ba6c08dd-c22a-4404-bc76-3e944f1a515b",
+    "transaction_id": "5693874c-c8cf-4ea6-a43b-5817af796011",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4fe5dd75-d4d8-43ba-a661-9567d74511e6",
+    "transaction_id": "d3b1e29a-10bd-40b6-b6e5-de466aadbd8b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.134885,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "086cb329-6eea-4f46-acc1-5e1265e927f8",
+    "transaction_id": "1e13ba04-f805-4d93-921b-456eabe13ebd",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.059485,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0dd38384-38b6-40e0-8ec0-f97cb25a97a4",
+    "transaction_id": "86326556-fc99-431c-b052-19b9157aa091",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.135218,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "86a0e3e7-ed0e-4f35-be9c-acb2012b9023",
+    "transaction_id": "7cf58147-2ebb-49a2-9e67-6f947b0597a0",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.139624,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "891e8752-41b4-4d18-9911-85c63132ef63",
+    "transaction_id": "fdcba04e-d876-4f8e-83b9-557e731f3da9",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.069705,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "114425b3-cc19-4cc8-b7c6-bdb422a4869a",
+    "transaction_id": "0265c300-36d4-43a3-8a13-60949bebc910",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "777c06e6-7155-4f99-845d-c97c8103a2b2",
+    "transaction_id": "8c8fd5d6-3282-4d05-bf5d-167d080a9644",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "fc06d9c7-7142-4577-8d60-2f8d1b3eeac2",
+    "transaction_id": "cd376fe9-ba15-46f8-b56f-f19c80ed80d5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5a1e259f-cef3-4515-bdc4-1519355bdd6b",
+    "transaction_id": "b96e8f8e-e837-4c79-80aa-bfbd8dde8ebb",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "75cb599d-5703-4a53-89f7-cea9be99ca41",
+    "transaction_id": "12857734-f7ab-4c12-a409-06cb4a89d182",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b54f071b-7421-49fc-a0a4-1b26e8104b7d",
+    "transaction_id": "a408072c-df9f-437a-9115-a8bc0e2d76d2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.060666,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "dd2c9519-5a4f-4a19-a5cc-1c3963c32aa9",
+    "transaction_id": "687037ba-8c71-47cc-ad87-469c9945144b",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "78b94e3c-74d2-4c4f-9739-2e72e5649225",
+    "transaction_id": "67d030cf-ed30-4a3e-9119-f3446cf5cc03",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.138831,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1fdd6fe8-a86a-4bff-9c67-129eb9e0937f",
+    "transaction_id": "b3e2ed2e-0835-4fe2-8851-3a1d06ac035c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136306,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ac8d4abb-50e9-42a2-b031-f5c94d4c715b",
+    "transaction_id": "44277666-d442-4a99-a031-fc29b7dbe930",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ce10ffd3-71ec-4f60-ba80-ab5c2a57ce06",
+    "transaction_id": "e540bbe9-6ebd-4143-bc9c-83b1e741a4e5",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "9f0c4fde-20f3-4d1e-b872-847c02b3fdf5",
+    "transaction_id": "f4a6f554-07b6-44d8-b10a-c5e284b3f560",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "1958ba79-aaad-4bfd-a8ba-609d443dcf6d",
+    "transaction_id": "6e6e1484-040f-42ea-8371-c2a71496c26c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.138831,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "8efdffd9-656a-4167-b912-f8a3a333c042",
+    "transaction_id": "ab661daf-c381-4f54-98bb-5908dad49948",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.153721,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2a41a69e-d906-4759-ba10-e94499f4e68a",
+    "transaction_id": "8e3fc642-89f5-4616-8527-8681d6761aa8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.03472,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "55ebc016-aee6-437e-b5ce-6a1df61f732d",
+    "transaction_id": "2a4ce78c-8342-4e06-981d-0848f636cbd4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.135405,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "59b4bca1-6c15-45a3-8a46-bbc860b69e52",
+    "transaction_id": "e0ae876b-940d-4bf2-b5af-3f5f15128fae",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.145023,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3f50a103-eb73-4ef0-923a-7ff3d78c95a1",
+    "transaction_id": "c1938482-80fb-485a-a3de-5ca0d3461cb2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.139624,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "47960696-fc6d-4e63-82e0-47b5efb9fda8",
+    "transaction_id": "15f19e0e-105d-47cd-a82e-f6bd957ea14c",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.138506,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e14f9f37-94fa-463c-b623-db425e0f3295",
+    "transaction_id": "3dc086b6-fca0-46d6-bce1-57779867e5d7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.132241,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "199b17eb-2b08-4aae-85c1-aebf81c824bf",
+    "transaction_id": "706b597c-3b89-4d64-9cdf-0bf1ca663ef2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.028055,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "2271e46c-4b5b-46b7-af32-de472b3e2d23",
+    "transaction_id": "8072def4-11bb-436b-bcae-15177da3f025",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "b4c8fc58-2a51-48ca-a512-d7e6a193ecea",
+    "transaction_id": "16412f68-d841-4df4-a92e-d68b3e2867fc",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a4790133-5566-4803-856b-3ff00c2504e6",
+    "transaction_id": "ef9e1f44-9f67-4736-ba4f-c4ea7d8d64e2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "08f28203-48d6-4c0c-b9a5-1d718e4cde6a",
+    "transaction_id": "993084ab-7dd5-4431-bc9a-d2347bf261f8",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.0264,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "756132cf-5236-4f0e-8b83-09af2d5ecc0b",
+    "transaction_id": "8fa3d0d5-9888-40f3-87ea-c50b24a643c6",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "d577ccd9-b400-491c-8c9c-6aea311b9b1c",
+    "transaction_id": "3e68055e-706f-44ad-b749-7e930b6c21a7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.012234,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "c6b71152-e8bd-4ee7-86fc-3527b08030e3",
+    "transaction_id": "b115a483-dc76-42c6-bb15-236f65d953aa",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.160461,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "02e146c3-01de-42cc-bb2f-b006ea442213",
+    "transaction_id": "5f7afc2f-081e-4683-88e6-f35725fa88d4",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "cd87d4ed-6db5-4da3-9b1d-b20d3de7fe0d",
+    "transaction_id": "c1719146-507c-4fcf-8f58-edfda1da51cb",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.139624,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "ca598cf6-0b32-4d46-a473-62feebb894bd",
+    "transaction_id": "d1ec573b-09b8-4a95-a548-9a1feff86059",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.136654,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4bc2da78-81d0-4c1b-ad1c-96e17c5987e5",
+    "transaction_id": "0e0bfcfd-27e2-4f71-a6d1-6457ace250b2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "e1d8bb67-6c70-408b-974b-c882866a807b",
+    "transaction_id": "7e2ea10c-afd1-4a79-982b-ab5d69eedd80",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "baf28d4f-722a-4772-b97e-0fe122b80987",
+    "transaction_id": "c68d5d2f-7d2c-411b-b88d-204ec588578a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137066,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "5cfe52b7-e4bd-43a0-95b2-e6717d1c0cf6",
+    "transaction_id": "90661936-1f3d-4345-9bd3-1a226ff9a180",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0ed52157-0be7-44e1-80b1-a8955299d185",
+    "transaction_id": "bc0e7294-adb3-4e10-ad55-06ab8e09419d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "a970f54b-0ccc-46fa-88e7-f294894a1889",
+    "transaction_id": "c72af65d-48ee-489e-a252-ac35c3db15e1",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "0088eb6a-2427-47ce-bd6b-9afe3e4fea6b",
+    "transaction_id": "a4f6936d-3460-44b0-8de4-0e7cab8a7454",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "4f0e98a7-64ac-4da2-a6aa-08459072d7bb",
+    "transaction_id": "93e84344-68ca-4be9-8fe6-284a2d9c7851",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": -0.009011,
+    "is_anomaly": true,
+    "risk_level": "medium"
+  },
+  {
+    "id": "66c0bb92-a128-4312-a799-b1b992456855",
+    "transaction_id": "4bc25b26-205d-4f55-92e3-654e039b0feb",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.060666,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "cd696de3-fc01-4a56-83a2-36d37a155436",
+    "transaction_id": "a9556339-96bc-4ea6-839b-e2f2abe3cea2",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.025165,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "3e08cd7b-4a7f-4a3c-8022-33237ca6c551",
+    "transaction_id": "ccb46414-2c47-43c9-92df-62263b26442a",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.13956,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "07a133a1-4822-41df-9b40-0aa36f33d08d",
+    "transaction_id": "e6b86616-8665-4807-91a9-c15e5ec5e91d",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.155856,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "391f61c4-cc0c-4ebb-bcfe-1d11f74a3226",
+    "transaction_id": "0c7f831d-d837-4a48-9fdc-c44b1b477667",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "51d1e1f3-e00d-4ea4-bfbe-2170b188939d",
+    "transaction_id": "9f7465ea-af0b-4ebe-bc50-c6d8ff59a840",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.141046,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "23f33f4f-09ac-46d9-b371-6b8158abe9c7",
+    "transaction_id": "3846e9a1-b2ae-4aef-b78f-ed276990ee20",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.139481,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "6b92a240-27a6-4ca8-b1fe-3debb5bb2199",
+    "transaction_id": "a1cd0e90-b86c-4e5c-9209-dcded2595ba7",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "03c61d99-ce4b-4d29-8bd8-93b04ba1cbb7",
+    "transaction_id": "d0b492fa-65a2-460d-963f-509c5b083c14",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137413,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "7afe7984-3168-41f5-87d6-5ddc2c55f84a",
+    "transaction_id": "ea23cefa-ff6c-4a11-983d-fc669a3c8d62",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
+  },
+  {
+    "id": "759ba755-7e76-4cbd-af8c-926bbb39e456",
+    "transaction_id": "e2fa8b60-a935-455f-a1f6-ec4e787a9004",
+    "upload_id": "bf567234-d27b-4e49-b415-de84ab9fec59",
+    "score": 0.137115,
+    "is_anomaly": false,
+    "risk_level": "low"
   }
 ]

@@ -33,7 +33,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link to="/" style={{ display:'flex', alignItems:'center', gap:12, textDecoration:'none', marginRight:24 }}>
           <img src="/logo.png" alt="AnomalyGuard Logo" style={{ width: 36, height: 36, objectFit: 'contain' }} />
-          <span style={{ fontWeight:800, fontSize:'1.15rem', color:'var(--text-1)', letterSpacing:'-0.03em' }}>
+          <span className="logo-text" style={{ fontWeight:800, fontSize:'1.15rem', color:'var(--text-1)', letterSpacing:'-0.03em' }}>
             AnomalyGuard
           </span>
         </Link>
@@ -57,7 +57,7 @@ export default function Navbar() {
         </div>
 
         {/* Right side */}
-        <div style={{ display:'flex', alignItems:'center', gap:16 }}>
+        <div className="right-nav" style={{ display:'flex', alignItems:'center', gap:16 }}>
           <button onClick={toggleTheme} className="btn-ghost" style={{ padding: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '50%', width: 38, height: 38 }}>
             {theme === 'dark' ? '☀️' : '🌙'}
           </button>
@@ -70,13 +70,18 @@ export default function Navbar() {
           <span style={{ fontSize:'0.85rem', color:'var(--text-3)', fontWeight: 500, display: 'none' }} className="user-email">
             {user?.email}
           </span>
-          <button onClick={handleSignOut} className="btn-primary" style={{ padding:'8px 18px', fontSize:'0.85rem' }}>
+          <button onClick={handleSignOut} className="btn-primary sign-out-btn" style={{ padding:'8px 18px', fontSize:'0.85rem' }}>
             Sign out
           </button>
         </div>
       </div>
       <style>{`
         @media (min-width: 600px) { .user-email { display: block !important; } }
+        @media (max-width: 600px) {
+          .logo-text { display: none !important; }
+          .right-nav { gap: 8px !important; }
+          .sign-out-btn { padding: 8px 12px !important; font-size: 0.75rem !important; }
+        }
       `}</style>
     </nav>
   )
