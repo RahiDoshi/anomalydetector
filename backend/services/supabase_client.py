@@ -180,7 +180,7 @@ def get_dashboard_stats(user_id: str) -> dict:
     total_anomalies = sum(u.get("anomaly_count", 0) for u in uploads)
     anomaly_pct   = round(total_anomalies / total_txns * 100, 1) if total_txns else 0
 
-    recent = sorted(uploads, key=lambda u: u.get("uploaded_at", ""), reverse=True)[:5]
+    recent = sorted(uploads, key=lambda u: u.get("uploaded_at", ""), reverse=True)
 
     return {
         "total_uploads":   total_uploads,

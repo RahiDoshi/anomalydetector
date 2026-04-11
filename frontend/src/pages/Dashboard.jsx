@@ -81,13 +81,12 @@ export default function Dashboard() {
             />
           </div>
 
-          {/* ── Recent Uploads Table ────────────────==== */}
+          {/* ── All Uploads Table ────────────────==== */}
           <div className="glass fade-up" style={{ padding:'2.5rem', animationDelay: '0.3s' }}>
             <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', marginBottom:'1.5rem' }}>
               <p style={{ margin:0, fontWeight:800, fontSize:'1.1rem', letterSpacing:'-0.02em', color:'var(--text-1)' }}>
-                Recent Files
+                All Uploaded Statements
               </p>
-              <Link to="/upload" className="btn-ghost" style={{ fontSize:'0.8rem', padding: '6px 14px', textDecoration:'none' }}>View All</Link>
             </div>
             
             {!data?.recent_uploads?.length ? (
