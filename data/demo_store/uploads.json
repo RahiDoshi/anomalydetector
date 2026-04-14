@@ -34,5 +34,14 @@
     "status": "done",
     "transaction_count": 44,
     "anomaly_count": 0
+  },
+  {
+    "id": "0e13298d-12dc-45bf-af57-62a21c78ffc8",
+    "user_id": "baeb462b-e35b-43f3-8d5f-c2fb53463b3e",
+    "filename": "9104855038328022026.pdf",
+    "uploaded_at": "2026-04-14T10:26:14.718458+00:00",
+    "status": "done",
+    "transaction_count": 44,
+    "anomaly_count": 0
   }
 ]
